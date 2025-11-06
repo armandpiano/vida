@@ -1,0 +1,1570 @@
+[2025-11-04 11:27:44] === INICIO PROCESO CAPEX ===
+[2025-11-04 11:27:44] IP: 10.0.2.2
+[2025-11-04 11:27:44] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 11:27:44] SESSION modulo: 2
+[2025-11-04 11:27:44] SESSION nombre: capex
+[2025-11-04 11:27:44] SAE empresa: 10
+[2025-11-04 11:27:44] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 11:27:44] POST raw (empresa): 10
+[2025-11-04 11:27:44] POST keys: datos,empresa,comentarioLibreDoc,moduloCapex,nombreCapex
+[2025-11-04 11:27:44] POST datos (len=2102) => {"generales":{"empresaId":"08","nmem":"10","fecha":"2025-11-04","fechaHoy":"2025-11-04","suRefer":"P003","camentarioDoc":"SF-MC-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID001 | obs doc","comentario_doc_libre":"obs doc amplias","tipoCapex":"Sin Factura","tipoGasto":"Mantenimiento Correctivo","tipoProdSA":...
+[2025-11-04 11:27:44] EXCEPCION => JSON inválido en 'datos'
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 11:32:40] === INICIO PROCESO CAPEX ===
+[2025-11-04 11:32:40] IP: 10.0.2.2
+[2025-11-04 11:32:40] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 11:32:40] SESSION modulo: 2
+[2025-11-04 11:32:40] SESSION nombre: capex
+[2025-11-04 11:32:40] SAE empresa: 10
+[2025-11-04 11:32:40] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 11:32:40] POST raw (empresa): 10
+[2025-11-04 11:32:40] POST keys: datos,empresa,comentarioLibreDoc,moduloCapex,nombreCapex
+[2025-11-04 11:32:40] POST datos (len=2116) => {"generales":{"empresaId":"08","nmem":"10","fecha":"2025-11-04","fechaHoy":"2025-11-04","suRefer":"P003","camentarioDoc":"SF-MP-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID001 | obs doc","comentario_doc_libre":"obs doc amplias","tipoCapex":"Sin Factura","tipoGasto":"Mantenimiento Preventivo","tipoProdSA":...
+[2025-11-04 11:32:40] EXCEPCION => JSON inválido en 'datos'
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 11:38:18] === INICIO PROCESO CAPEX ===
+[2025-11-04 11:38:18] IP: 10.0.2.2
+[2025-11-04 11:38:18] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 11:38:18] SESSION modulo: 
+[2025-11-04 11:38:18] SESSION nombre: 
+[2025-11-04 11:38:18] SAE empresa: 10
+[2025-11-04 11:38:18] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 11:38:18] POST raw (empresa): (no enviada)
+[2025-11-04 11:38:18] POST keys: 
+[2025-11-04 11:38:18] POST datos (len=0) => 
+[2025-11-04 11:38:18] Generales: []
+[2025-11-04 11:38:18] Partidas count: 0
+[2025-11-04 11:38:18] folioSae= | folioSae2=0 | folioSaeS= | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 11:38:18] subtotal=0 | impuestos=0 | retISR=0 | retIVA=0 | total=0
+[2025-11-04 11:38:18] comentarioDoc=' --' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 11:38:18'
+[2025-11-04 11:38:18] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+             SET ULT_DOC = '0', FECH_ULT_DOC = '2025-11-04 11:38:18'
+             WHERE TIP_DOC = 'q' AND SERIE = ''
+[2025-11-04 11:38:18] FB FOLIOSC OK
+[2025-11-04 11:38:18] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 11:38:18] OBS_DOCC ultimo=31, nuevo=32
+[2025-11-04 11:38:18] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (32, ' --')
+[2025-11-04 11:38:18] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 11:38:18] FB COMPQ SQL => INSERT INTO COMPQ10 (
+        TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+        FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+        CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+        IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+        DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+        NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+        TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+        FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+        CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+        IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+        DOC_SIG, FORMAENVIO, METODODEPAGO
+    ) VALUES (
+        'q', '', '', 'E', '',
+        '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+        0, 0, 0, 0, 0,
+        NULL, NULL, NULL, NULL,
+        0, 0, 0, NULL, 32,
+        1, 'S', 'N', 'O',
+        'O', 1, 1, NULL,
+        '2025-11-04 11:38:18', '', 0, 0, 'S',
+        'N', 'N', 0, 0,
+        0, '', '', NULL,
+        NULL, NULL, 'PUE'
+    )
+[2025-11-04 11:38:18] FB COMPQ OK
+[2025-11-04 11:38:18] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('')
+[2025-11-04 11:38:18] FB COMPQ_CLIB INSERT OK
+[2025-11-04 11:38:18] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+            SET CAMPLIB1  = '',           -- 1  Tipo de Capex
+                CAMPLIB2  = '',           -- 2  Tipo de Gasto
+                CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                CAMPLIB4  = '',            -- 4  Zona   (ABREV + NOMBRE)
+                CAMPLIB5  = '',          -- 5  Supervisor
+                CAMPLIB6  = '',             -- 6  Técnico
+                CAMPLIB7  = '',           -- 7  Peso TN
+                CAMPLIB8  = '',          -- 8  Proyecto
+                CAMPLIB9  = '',         -- 9  Presupuesto
+                CAMPLIB10 = '',            -- 10 Garantía
+                CAMPLIB11 = '',           -- 11 No Económico
+                CAMPLIB12 = '',          -- 12 Folio Incidencia
+                CAMPLIB13 = '',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                CAMPLIB14 = '',        -- 14 Departamento   (⚠️ antes tenías área)
+                CAMPLIB15 = '',            -- 15 Vehículo
+                CAMPLIB16 = '',  -- 16 Elaboró
+                CAMPLIB17 = '',              -- 17 Semana
+                CAMPLIB18 = '',         -- 18 Gerente
+                CAMPLIB19 = '',          -- 19 Vuelta
+                CAMPLIB20 = '',  -- 20 Enviar a (nombre del proveedor)
+                CAMPLIB22 = '', -- 22 Cuadrilla
+                CAMPLIB23 = '' -- 23 Comentario libre de mi documento
+            WHERE CLAVE_DOC = ''
+[2025-11-04 11:38:18] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 11:38:18] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+               SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+               WHERE ID_TABLA = 57
+[2025-11-04 11:38:18] FB TBLCONTROL OK
+[2025-11-04 11:38:18] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 11:48:36] === INICIO PROCESO CAPEX ===
+[2025-11-04 11:48:36] IP: 10.0.2.2
+[2025-11-04 11:48:36] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 11:48:36] SESSION modulo: 
+[2025-11-04 11:48:36] SESSION nombre: 
+[2025-11-04 11:48:36] SAE empresa: 10
+[2025-11-04 11:48:36] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 11:48:36] POST raw (empresa): (no enviada)
+[2025-11-04 11:48:36] POST keys: 
+[2025-11-04 11:48:36] POST datos (len=0) => 
+[2025-11-04 11:48:36] Generales: []
+[2025-11-04 11:48:36] Partidas count: 0
+[2025-11-04 11:48:36] folioSae= | folioSae2=0 | folioSaeS= | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 11:48:36] subtotal=0 | impuestos=0 | retISR=0 | retIVA=0 | total=0
+[2025-11-04 11:48:36] comentarioDoc=' --' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 11:48:36'
+[2025-11-04 11:48:36] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+             SET ULT_DOC = '0', FECH_ULT_DOC = '2025-11-04 11:48:36'
+             WHERE TIP_DOC = 'q' AND SERIE = ''
+[2025-11-04 11:48:36] FB FOLIOSC OK
+[2025-11-04 11:48:36] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 11:48:36] OBS_DOCC ultimo=32, nuevo=33
+[2025-11-04 11:48:36] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (33, ' --')
+[2025-11-04 11:48:36] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 11:48:36] FB COMPQ SQL => INSERT INTO COMPQ10 (
+        TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+        FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+        CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+        IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+        DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+        NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+        TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+        FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+        CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+        IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+        DOC_SIG, FORMAENVIO, METODODEPAGO
+    ) VALUES (
+        'q', '', '', 'E', '',
+        '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+        0, 0, 0, 0, 0,
+        NULL, NULL, NULL, NULL,
+        0, 0, 0, NULL, 33,
+        1, 'S', 'N', 'O',
+        'O', 1, 1, NULL,
+        '2025-11-04 11:48:36', '', 0, 0, 'S',
+        'N', 'N', 0, 0,
+        0, '', '', NULL,
+        NULL, NULL, 'PUE'
+    )
+[2025-11-04 11:48:36] FB COMPQ ERROR => violation of PRIMARY or UNIQUE KEY constraint "PK_COMPQ10" on table "COMPQ10" 
+[2025-11-04 11:48:36] EXCEPCION => Error en COMPQ10 (ver traza).
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 11:54:43] === INICIO PROCESO CAPEX ===
+[2025-11-04 11:54:43] IP: 10.0.2.2
+[2025-11-04 11:54:43] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 11:54:43] SESSION modulo: 
+[2025-11-04 11:54:43] SESSION nombre: 
+[2025-11-04 11:54:43] SAE empresa: 10
+[2025-11-04 11:54:43] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 11:54:43] POST raw (empresa): (no enviada)
+[2025-11-04 11:54:43] POST keys: 
+[2025-11-04 11:54:43] POST datos (len=0) => 
+[2025-11-04 11:54:43] Generales: []
+[2025-11-04 11:54:43] Partidas count: 0
+[2025-11-04 11:54:43] folioSae= | folioSae2=0 | folioSaeS= | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 11:54:43] subtotal=0 | impuestos=0 | retISR=0 | retIVA=0 | total=0
+[2025-11-04 11:54:43] comentarioDoc=' --' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 11:54:43'
+[2025-11-04 11:54:43] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+             SET ULT_DOC = '0', FECH_ULT_DOC = '2025-11-04 11:54:43'
+             WHERE TIP_DOC = 'q' AND SERIE = ''
+[2025-11-04 11:54:43] FB FOLIOSC OK
+[2025-11-04 11:54:43] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 11:54:43] OBS_DOCC ultimo=33, nuevo=34
+[2025-11-04 11:54:43] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (34, ' --')
+[2025-11-04 11:54:43] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 11:54:43] FB COMPQ SQL => INSERT INTO COMPQ10 (
+        TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+        FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+        CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+        IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+        DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+        NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+        TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+        FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+        CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+        IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+        DOC_SIG, FORMAENVIO, METODODEPAGO
+    ) VALUES (
+        'q', '', '', 'E', '',
+        '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+        0, 0, 0, 0, 0,
+        NULL, NULL, NULL, NULL,
+        0, 0, 0, NULL, 34,
+        1, 'S', 'N', 'O',
+        'O', 1, 1, NULL,
+        '2025-11-04 11:54:43', '', 0, 0, 'S',
+        'N', 'N', 0, 0,
+        0, '', '', NULL,
+        NULL, NULL, 'PUE'
+    )
+[2025-11-04 11:54:43] FB COMPQ ERROR => violation of PRIMARY or UNIQUE KEY constraint "PK_COMPQ10" on table "COMPQ10" 
+[2025-11-04 11:54:43] EXCEPCION => Error en COMPQ10 (ver traza).
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 12:03:33] === INICIO PROCESO CAPEX ===
+[2025-11-04 12:03:33] IP: 10.0.2.2
+[2025-11-04 12:03:33] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 12:03:33] SESSION modulo: 
+[2025-11-04 12:03:33] SESSION nombre: 
+[2025-11-04 12:03:33] SAE empresa: 10
+[2025-11-04 12:03:33] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 12:03:33] POST raw (empresa): (no enviada)
+[2025-11-04 12:03:33] POST keys: 
+[2025-11-04 12:03:33] POST datos (len=0) => 
+[2025-11-04 12:03:33] Generales: []
+[2025-11-04 12:03:33] Partidas count: 0
+[2025-11-04 12:03:33] folioSae= | folioSae2=0 | folioSaeS= | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 12:03:33] subtotal=0 | impuestos=0 | retISR=0 | retIVA=0 | total=0
+[2025-11-04 12:03:33] comentarioDoc=' --' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 12:03:33'
+[2025-11-04 12:03:33] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+             SET ULT_DOC = '0', FECH_ULT_DOC = '2025-11-04 12:03:33'
+             WHERE TIP_DOC = 'q' AND SERIE = ''
+[2025-11-04 12:03:33] FB FOLIOSC OK
+[2025-11-04 12:03:33] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 12:03:33] OBS_DOCC ultimo=0, nuevo=1
+[2025-11-04 12:03:33] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (1, ' --')
+[2025-11-04 12:03:33] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 12:03:33] FB COMPQ SQL => INSERT INTO COMPQ10 (
+        TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+        FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+        CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+        IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+        DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+        NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+        TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+        FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+        CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+        IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+        DOC_SIG, FORMAENVIO, METODODEPAGO
+    ) VALUES (
+        'q', '', '', 'E', '',
+        '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+        0, 0, 0, 0, 0,
+        NULL, NULL, NULL, NULL,
+        0, 0, 0, NULL, 1,
+        1, 'S', 'N', 'O',
+        'O', 1, 1, NULL,
+        '2025-11-04 12:03:33', '', 0, 0, 'S',
+        'N', 'N', 0, 0,
+        0, '', '', NULL,
+        NULL, NULL, 'PUE'
+    )
+[2025-11-04 12:03:33] FB COMPQ OK
+[2025-11-04 12:03:33] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('')
+[2025-11-04 12:03:33] FB COMPQ_CLIB INSERT OK
+[2025-11-04 12:03:33] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+            SET CAMPLIB1  = '',           -- 1  Tipo de Capex
+                CAMPLIB2  = '',           -- 2  Tipo de Gasto
+                CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                CAMPLIB4  = '',            -- 4  Zona   (ABREV + NOMBRE)
+                CAMPLIB5  = '',          -- 5  Supervisor
+                CAMPLIB6  = '',             -- 6  Técnico
+                CAMPLIB7  = '',           -- 7  Peso TN
+                CAMPLIB8  = '',          -- 8  Proyecto
+                CAMPLIB9  = '',         -- 9  Presupuesto
+                CAMPLIB10 = '',            -- 10 Garantía
+                CAMPLIB11 = '',           -- 11 No Económico
+                CAMPLIB12 = '',          -- 12 Folio Incidencia
+                CAMPLIB13 = '',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                CAMPLIB14 = '',        -- 14 Departamento   (⚠️ antes tenías área)
+                CAMPLIB15 = '',            -- 15 Vehículo
+                CAMPLIB16 = '',  -- 16 Elaboró
+                CAMPLIB17 = '',              -- 17 Semana
+                CAMPLIB18 = '',         -- 18 Gerente
+                CAMPLIB19 = '',          -- 19 Vuelta
+                CAMPLIB20 = '',  -- 20 Enviar a (nombre del proveedor)
+                CAMPLIB22 = '', -- 22 Cuadrilla
+                CAMPLIB23 = '' -- 23 Comentario libre de mi documento
+            WHERE CLAVE_DOC = ''
+[2025-11-04 12:03:33] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 12:03:33] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+               SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+               WHERE ID_TABLA = 57
+[2025-11-04 12:03:33] FB TBLCONTROL OK
+[2025-11-04 12:03:33] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 12:07:35] === INICIO PROCESO CAPEX ===
+[2025-11-04 12:07:35] IP: 10.0.2.2
+[2025-11-04 12:07:35] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 12:07:35] SESSION modulo: 
+[2025-11-04 12:07:35] SESSION nombre: 
+[2025-11-04 12:07:35] SAE empresa: 10
+[2025-11-04 12:07:35] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 12:07:35] POST raw (empresa): (no enviada)
+[2025-11-04 12:07:35] POST keys: 
+[2025-11-04 12:07:35] POST datos (len=0) => 
+[2025-11-04 12:07:35] Generales: []
+[2025-11-04 12:07:35] Partidas count: 0
+[2025-11-04 12:07:35] folioSae= | folioSae2=0 | folioSaeS= | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 12:07:35] subtotal=0 | impuestos=0 | retISR=0 | retIVA=0 | total=0
+[2025-11-04 12:07:35] comentarioDoc=' --' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 12:07:35'
+[2025-11-04 12:07:35] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+             SET ULT_DOC = '0', FECH_ULT_DOC = '2025-11-04 12:07:35'
+             WHERE TIP_DOC = 'q' AND SERIE = ''
+[2025-11-04 12:07:35] FB FOLIOSC OK
+[2025-11-04 12:07:35] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 12:07:35] OBS_DOCC ultimo=0, nuevo=1
+[2025-11-04 12:07:35] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (1, ' --')
+[2025-11-04 12:07:35] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 12:07:35] FB COMPQ SQL => INSERT INTO COMPQ10 (
+        TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+        FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+        CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+        IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+        DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+        NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+        TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+        FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+        CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+        IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+        DOC_SIG, FORMAENVIO, METODODEPAGO
+    ) VALUES (
+        'q', '', '', 'E', '',
+        '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+        0, 0, 0, 0, 0,
+        NULL, NULL, NULL, NULL,
+        0, 0, 0, NULL, 1,
+        1, 'S', 'N', 'O',
+        'O', 1, 1, NULL,
+        '2025-11-04 12:07:35', '', 0, 0, 'S',
+        'N', 'N', 0, 0,
+        0, '', '', NULL,
+        NULL, NULL, 'PUE'
+    )
+[2025-11-04 12:07:35] FB COMPQ OK
+[2025-11-04 12:07:35] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('')
+[2025-11-04 12:07:35] FB COMPQ_CLIB INSERT OK
+[2025-11-04 12:07:35] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+            SET CAMPLIB1  = '',           -- 1  Tipo de Capex
+                CAMPLIB2  = '',           -- 2  Tipo de Gasto
+                CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                CAMPLIB4  = '',            -- 4  Zona   (ABREV + NOMBRE)
+                CAMPLIB5  = '',          -- 5  Supervisor
+                CAMPLIB6  = '',             -- 6  Técnico
+                CAMPLIB7  = '',           -- 7  Peso TN
+                CAMPLIB8  = '',          -- 8  Proyecto
+                CAMPLIB9  = '',         -- 9  Presupuesto
+                CAMPLIB10 = '',            -- 10 Garantía
+                CAMPLIB11 = '',           -- 11 No Económico
+                CAMPLIB12 = '',          -- 12 Folio Incidencia
+                CAMPLIB13 = '',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                CAMPLIB14 = '',        -- 14 Departamento   (⚠️ antes tenías área)
+                CAMPLIB15 = '',            -- 15 Vehículo
+                CAMPLIB16 = '',  -- 16 Elaboró
+                CAMPLIB17 = '',              -- 17 Semana
+                CAMPLIB18 = '',         -- 18 Gerente
+                CAMPLIB19 = '',          -- 19 Vuelta
+                CAMPLIB20 = '',  -- 20 Enviar a (nombre del proveedor)
+                CAMPLIB22 = '', -- 22 Cuadrilla
+                CAMPLIB23 = '' -- 23 Comentario libre de mi documento
+            WHERE CLAVE_DOC = ''
+[2025-11-04 12:07:35] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 12:07:35] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+               SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+               WHERE ID_TABLA = 57
+[2025-11-04 12:07:35] FB TBLCONTROL OK
+[2025-11-04 12:07:35] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 12:14:34] === INICIO PROCESO CAPEX ===
+[2025-11-04 12:14:34] IP: 10.0.2.2
+[2025-11-04 12:14:34] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 12:14:34] SESSION modulo: 
+[2025-11-04 12:14:34] SESSION nombre: 
+[2025-11-04 12:14:34] SAE empresa: 10
+[2025-11-04 12:14:34] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 12:14:34] POST raw (empresa): (no enviada)
+[2025-11-04 12:14:34] POST keys: 
+[2025-11-04 12:14:34] POST datos (len=0) => 
+[2025-11-04 12:14:34] Generales: []
+[2025-11-04 12:14:34] Partidas count: 0
+[2025-11-04 12:14:34] folioSae= | folioSae2=0 | folioSaeS= | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 12:14:34] subtotal=0 | impuestos=0 | retISR=0 | retIVA=0 | total=0
+[2025-11-04 12:14:34] comentarioDoc=' --' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 12:14:34'
+[2025-11-04 12:14:34] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+             SET ULT_DOC = '0', FECH_ULT_DOC = '2025-11-04 12:14:34'
+             WHERE TIP_DOC = 'q' AND SERIE = ''
+[2025-11-04 12:14:34] FB FOLIOSC OK
+[2025-11-04 12:14:34] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 12:14:34] OBS_DOCC ultimo=0, nuevo=1
+[2025-11-04 12:14:34] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (1, ' --')
+[2025-11-04 12:14:34] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 12:14:34] FB COMPQ SQL => INSERT INTO COMPQ10 (
+        TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+        FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+        CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+        IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+        DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+        NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+        TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+        FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+        CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+        IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+        DOC_SIG, FORMAENVIO, METODODEPAGO
+    ) VALUES (
+        'q', '', '', 'E', '',
+        '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+        0, 0, 0, 0, 0,
+        NULL, NULL, NULL, NULL,
+        0, 0, 0, NULL, 1,
+        1, 'S', 'N', 'O',
+        'O', 1, 1, NULL,
+        '2025-11-04 12:14:34', '', 0, 0, 'S',
+        'N', 'N', 0, 0,
+        0, '', '', NULL,
+        NULL, NULL, 'PUE'
+    )
+[2025-11-04 12:14:34] FB COMPQ OK
+[2025-11-04 12:14:34] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('')
+[2025-11-04 12:14:34] FB COMPQ_CLIB INSERT OK
+[2025-11-04 12:14:34] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+            SET CAMPLIB1  = '',           -- 1  Tipo de Capex
+                CAMPLIB2  = '',           -- 2  Tipo de Gasto
+                CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                CAMPLIB4  = '',            -- 4  Zona   (ABREV + NOMBRE)
+                CAMPLIB5  = '',          -- 5  Supervisor
+                CAMPLIB6  = '',             -- 6  Técnico
+                CAMPLIB7  = '',           -- 7  Peso TN
+                CAMPLIB8  = '',          -- 8  Proyecto
+                CAMPLIB9  = '',         -- 9  Presupuesto
+                CAMPLIB10 = '',            -- 10 Garantía
+                CAMPLIB11 = '',           -- 11 No Económico
+                CAMPLIB12 = '',          -- 12 Folio Incidencia
+                CAMPLIB13 = '',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                CAMPLIB14 = '',        -- 14 Departamento   (⚠️ antes tenías área)
+                CAMPLIB15 = '',            -- 15 Vehículo
+                CAMPLIB16 = '',  -- 16 Elaboró
+                CAMPLIB17 = '',              -- 17 Semana
+                CAMPLIB18 = '',         -- 18 Gerente
+                CAMPLIB19 = '',          -- 19 Vuelta
+                CAMPLIB20 = '',  -- 20 Enviar a (nombre del proveedor)
+                CAMPLIB22 = '', -- 22 Cuadrilla
+                CAMPLIB23 = '' -- 23 Comentario libre de mi documento
+            WHERE CLAVE_DOC = ''
+[2025-11-04 12:14:34] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 12:14:34] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+               SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+               WHERE ID_TABLA = 57
+[2025-11-04 12:14:34] FB TBLCONTROL OK
+[2025-11-04 12:14:34] ✅ Commit realizado correctamente
+[2025-11-04 12:14:34] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 12:24:24] === INICIO PROCESO CAPEX ===
+[2025-11-04 12:24:24] IP: 10.0.2.2
+[2025-11-04 12:24:24] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 12:24:24] SESSION modulo: 
+[2025-11-04 12:24:24] SESSION nombre: 
+[2025-11-04 12:24:24] SAE empresa: 10
+[2025-11-04 12:24:24] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 12:24:24] POST raw (empresa): (no enviada)
+[2025-11-04 12:24:24] POST keys: 
+[2025-11-04 12:24:24] POST datos (len=0) => 
+[2025-11-04 12:24:24] === Transacción iniciada ===
+[2025-11-04 12:24:24] Generales: []
+[2025-11-04 12:24:24] Partidas count: 0
+[2025-11-04 12:24:24] folioSae= | folioSae2=0 | folioSaeS= | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 12:24:24] subtotal=0 | impuestos=0 | retISR=0 | retIVA=0 | total=0
+[2025-11-04 12:24:24] comentarioDoc=' --' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 12:24:24'
+[2025-11-04 12:24:24] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+             SET ULT_DOC = '0', FECH_ULT_DOC = '2025-11-04 12:24:24'
+             WHERE TIP_DOC = 'q' AND SERIE = ''
+[2025-11-04 12:24:24] FB FOLIOSC OK
+[2025-11-04 12:24:24] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 12:24:24] OBS_DOCC ultimo=0, nuevo=1
+[2025-11-04 12:24:24] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (1, ' --')
+[2025-11-04 12:24:24] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 12:24:24] FB COMPQ SQL => INSERT INTO COMPQ10 (
+        TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+        FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+        CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+        IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+        DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+        NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+        TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+        FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+        CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+        IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+        DOC_SIG, FORMAENVIO, METODODEPAGO
+    ) VALUES (
+        'q', '', '', 'E', '',
+        '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+        0, 0, 0, 0, 0,
+        NULL, NULL, NULL, NULL,
+        0, 0, 0, NULL, 1,
+        1, 'S', 'N', 'O',
+        'O', 1, 1, NULL,
+        '2025-11-04 12:24:24', '', 0, 0, 'S',
+        'N', 'N', 0, 0,
+        0, '', '', NULL,
+        NULL, NULL, 'PUE'
+    )
+[2025-11-04 12:24:24] FB COMPQ OK
+[2025-11-04 12:24:24] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('')
+[2025-11-04 12:24:24] FB COMPQ_CLIB INSERT OK
+[2025-11-04 12:24:24] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+            SET CAMPLIB1  = '',           -- 1  Tipo de Capex
+                CAMPLIB2  = '',           -- 2  Tipo de Gasto
+                CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                CAMPLIB4  = '',            -- 4  Zona   (ABREV + NOMBRE)
+                CAMPLIB5  = '',          -- 5  Supervisor
+                CAMPLIB6  = '',             -- 6  Técnico
+                CAMPLIB7  = '',           -- 7  Peso TN
+                CAMPLIB8  = '',          -- 8  Proyecto
+                CAMPLIB9  = '',         -- 9  Presupuesto
+                CAMPLIB10 = '',            -- 10 Garantía
+                CAMPLIB11 = '',           -- 11 No Económico
+                CAMPLIB12 = '',          -- 12 Folio Incidencia
+                CAMPLIB13 = '',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                CAMPLIB14 = '',        -- 14 Departamento   (⚠️ antes tenías área)
+                CAMPLIB15 = '',            -- 15 Vehículo
+                CAMPLIB16 = '',  -- 16 Elaboró
+                CAMPLIB17 = '',              -- 17 Semana
+                CAMPLIB18 = '',         -- 18 Gerente
+                CAMPLIB19 = '',          -- 19 Vuelta
+                CAMPLIB20 = '',  -- 20 Enviar a (nombre del proveedor)
+                CAMPLIB22 = '', -- 22 Cuadrilla
+                CAMPLIB23 = '' -- 23 Comentario libre de mi documento
+            WHERE CLAVE_DOC = ''
+[2025-11-04 12:24:24] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 12:24:24] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+               SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+               WHERE ID_TABLA = 57
+[2025-11-04 12:24:24] FB TBLCONTROL OK
+[2025-11-04 12:24:24] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 12:27:57] === INICIO PROCESO CAPEX ===
+[2025-11-04 12:27:57] IP: 10.0.2.2
+[2025-11-04 12:27:57] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 12:27:57] SESSION modulo: 2
+[2025-11-04 12:27:57] SESSION nombre: capex
+[2025-11-04 12:27:57] SAE empresa: 10
+[2025-11-04 12:27:57] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 12:27:57] POST raw (empresa): 10
+[2025-11-04 12:27:57] POST keys: datos,empresa,comentarioLibreDoc,moduloCapex,nombreCapex
+[2025-11-04 12:27:57] POST datos (len=) => 
+[2025-11-04 12:27:57] === Transacción iniciada ===
+[2025-11-04 12:27:57] Generales: []
+[2025-11-04 12:27:57] Partidas count: 0
+[2025-11-04 12:27:57] folioSae= | folioSae2=0 | folioSaeS= | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 12:27:57] subtotal=0 | impuestos=0 | retISR=0 | retIVA=0 | total=0
+[2025-11-04 12:27:57] comentarioDoc=' --' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 12:27:57'
+[2025-11-04 12:27:57] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+             SET ULT_DOC = '0', FECH_ULT_DOC = '2025-11-04 12:27:57'
+             WHERE TIP_DOC = 'q' AND SERIE = ''
+[2025-11-04 12:27:57] FB FOLIOSC OK
+[2025-11-04 12:27:57] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 12:27:57] OBS_DOCC ultimo=0, nuevo=1
+[2025-11-04 12:27:57] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (1, ' --')
+[2025-11-04 12:27:57] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 12:27:57] FB COMPQ SQL => INSERT INTO COMPQ10 (
+        TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+        FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+        CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+        IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+        DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+        NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+        TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+        FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+        CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+        IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+        DOC_SIG, FORMAENVIO, METODODEPAGO
+    ) VALUES (
+        'q', '', '', 'E', '',
+        '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+        0, 0, 0, 0, 0,
+        NULL, NULL, NULL, NULL,
+        0, 0, 0, NULL, 1,
+        1, 'S', 'N', 'O',
+        'O', 1, 1, NULL,
+        '2025-11-04 12:27:57', '', 0, 0, 'S',
+        'N', 'N', 0, 0,
+        0, '', '', NULL,
+        NULL, NULL, 'PUE'
+    )
+[2025-11-04 12:27:57] FB COMPQ OK
+[2025-11-04 12:27:57] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('')
+[2025-11-04 12:27:57] FB COMPQ_CLIB INSERT OK
+[2025-11-04 12:27:57] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+            SET CAMPLIB1  = '',           -- 1  Tipo de Capex
+                CAMPLIB2  = '',           -- 2  Tipo de Gasto
+                CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                CAMPLIB4  = '',            -- 4  Zona   (ABREV + NOMBRE)
+                CAMPLIB5  = '',          -- 5  Supervisor
+                CAMPLIB6  = '',             -- 6  Técnico
+                CAMPLIB7  = '',           -- 7  Peso TN
+                CAMPLIB8  = '',          -- 8  Proyecto
+                CAMPLIB9  = '',         -- 9  Presupuesto
+                CAMPLIB10 = '',            -- 10 Garantía
+                CAMPLIB11 = '',           -- 11 No Económico
+                CAMPLIB12 = '',          -- 12 Folio Incidencia
+                CAMPLIB13 = '',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                CAMPLIB14 = '',        -- 14 Departamento   (⚠️ antes tenías área)
+                CAMPLIB15 = '',            -- 15 Vehículo
+                CAMPLIB16 = 'capex',  -- 16 Elaboró
+                CAMPLIB17 = '',              -- 17 Semana
+                CAMPLIB18 = '',         -- 18 Gerente
+                CAMPLIB19 = '',          -- 19 Vuelta
+                CAMPLIB20 = '',  -- 20 Enviar a (nombre del proveedor)
+                CAMPLIB22 = '', -- 22 Cuadrilla
+                CAMPLIB23 = '' -- 23 Comentario libre de mi documento
+            WHERE CLAVE_DOC = ''
+[2025-11-04 12:27:57] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 12:27:57] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+               SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+               WHERE ID_TABLA = 57
+[2025-11-04 12:27:57] FB TBLCONTROL OK
+[2025-11-04 12:27:57] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 12:34:36] === INICIO PROCESO CAPEX ===
+[2025-11-04 12:34:36] IP: 10.0.2.2
+[2025-11-04 12:34:36] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 12:34:36] SESSION modulo: 
+[2025-11-04 12:34:36] SESSION nombre: 
+[2025-11-04 12:34:36] SAE empresa: 10
+[2025-11-04 12:34:36] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 12:34:36] POST raw (empresa): (no enviada)
+[2025-11-04 12:34:36] POST keys: 
+[2025-11-04 12:34:36] POST datos (len=0) => 
+[2025-11-04 12:34:36] === Transacción iniciada ===
+[2025-11-04 12:34:36] Generales: []
+[2025-11-04 12:34:36] Partidas count: 0
+[2025-11-04 12:34:36] folioSae= | folioSae2=0 | folioSaeS= | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 12:34:36] subtotal=0 | impuestos=0 | retISR=0 | retIVA=0 | total=0
+[2025-11-04 12:34:36] comentarioDoc=' --' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 12:34:36'
+[2025-11-04 12:34:36] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+             SET ULT_DOC = '0', FECH_ULT_DOC = '2025-11-04 12:34:36'
+             WHERE TIP_DOC = 'q' AND SERIE = ''
+[2025-11-04 12:34:36] FB FOLIOSC OK
+[2025-11-04 12:34:36] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 12:34:36] OBS_DOCC ultimo=0, nuevo=1
+[2025-11-04 12:34:36] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (1, ' --')
+[2025-11-04 12:34:36] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 12:34:36] FB COMPQ SQL => INSERT INTO COMPQ10 (
+        TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+        FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+        CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+        IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+        DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+        NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+        TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+        FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+        CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+        IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+        DOC_SIG, FORMAENVIO, METODODEPAGO
+    ) VALUES (
+        'q', '', '', 'E', '',
+        '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+        0, 0, 0, 0, 0,
+        NULL, NULL, NULL, NULL,
+        0, 0, 0, NULL, 1,
+        1, 'S', 'N', 'O',
+        'O', 1, 1, NULL,
+        '2025-11-04 12:34:36', '', 0, 0, 'S',
+        'N', 'N', 0, 0,
+        0, '', '', NULL,
+        NULL, NULL, 'PUE'
+    )
+[2025-11-04 12:34:36] FB COMPQ OK
+[2025-11-04 12:34:36] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('')
+[2025-11-04 12:34:36] FB COMPQ_CLIB INSERT OK
+[2025-11-04 12:34:36] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+            SET CAMPLIB1  = '',           -- 1  Tipo de Capex
+                CAMPLIB2  = '',           -- 2  Tipo de Gasto
+                CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                CAMPLIB4  = '',            -- 4  Zona   (ABREV + NOMBRE)
+                CAMPLIB5  = '',          -- 5  Supervisor
+                CAMPLIB6  = '',             -- 6  Técnico
+                CAMPLIB7  = '',           -- 7  Peso TN
+                CAMPLIB8  = '',          -- 8  Proyecto
+                CAMPLIB9  = '',         -- 9  Presupuesto
+                CAMPLIB10 = '',            -- 10 Garantía
+                CAMPLIB11 = '',           -- 11 No Económico
+                CAMPLIB12 = '',          -- 12 Folio Incidencia
+                CAMPLIB13 = '',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                CAMPLIB14 = '',        -- 14 Departamento   (⚠️ antes tenías área)
+                CAMPLIB15 = '',            -- 15 Vehículo
+                CAMPLIB16 = '',  -- 16 Elaboró
+                CAMPLIB17 = '',              -- 17 Semana
+                CAMPLIB18 = '',         -- 18 Gerente
+                CAMPLIB19 = '',          -- 19 Vuelta
+                CAMPLIB20 = '',  -- 20 Enviar a (nombre del proveedor)
+                CAMPLIB22 = '', -- 22 Cuadrilla
+                CAMPLIB23 = '' -- 23 Comentario libre de mi documento
+            WHERE CLAVE_DOC = ''
+[2025-11-04 12:34:36] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 12:34:36] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+               SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+               WHERE ID_TABLA = 57
+[2025-11-04 12:34:36] FB TBLCONTROL OK
+[2025-11-04 12:34:36] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 12:43:25] === INICIO PROCESO CAPEX ===
+[2025-11-04 12:43:25] IP: 10.0.2.2
+[2025-11-04 12:43:25] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 12:43:25] SESSION modulo: 
+[2025-11-04 12:43:25] SESSION nombre: 
+[2025-11-04 12:43:25] SAE empresa: 10
+[2025-11-04 12:43:25] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 12:43:25] POST raw (empresa): (no enviada)
+[2025-11-04 12:43:25] POST keys: 
+[2025-11-04 12:43:25] POST datos (len=0) => 
+[2025-11-04 12:43:25] === Transacción iniciada ===
+[2025-11-04 12:43:25] Generales: []
+[2025-11-04 12:43:25] Partidas count: 0
+[2025-11-04 12:43:25] folioSae= | folioSae2=0 | folioSaeS= | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 12:43:25] subtotal=0 | impuestos=0 | retISR=0 | retIVA=0 | total=0
+[2025-11-04 12:43:25] comentarioDoc=' --' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 12:43:25'
+[2025-11-04 12:43:25] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+                 SET ULT_DOC = '0', FECH_ULT_DOC = '2025-11-04 12:43:25'
+                 WHERE TIP_DOC = 'q' AND SERIE = ''
+[2025-11-04 12:43:25] FB FOLIOSC OK
+[2025-11-04 12:43:25] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 12:43:25] OBS_DOCC ultimo=0, nuevo=1
+[2025-11-04 12:43:25] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (1, ' --')
+[2025-11-04 12:43:25] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 12:43:25] FB COMPQ SQL => INSERT INTO COMPQ10 (
+            TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+            FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+            CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+            IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+            DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+            NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+            TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+            FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+            CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+            IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+            DOC_SIG, FORMAENVIO, METODODEPAGO
+        ) VALUES (
+            'q', '', '', 'E', '',
+            '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+            0, 0, 0, 0, 0,
+            NULL, NULL, NULL, NULL,
+            0, 0, 0, NULL, 1,
+            1, 'S', 'N', 'O',
+            'O', 1, 1, NULL,
+            '2025-11-04 12:43:25', '', 0, 0, 'S',
+            'N', 'N', 0, 0,
+            0, '', '', NULL,
+            NULL, NULL, 'PUE'
+        )
+[2025-11-04 12:43:25] FB COMPQ OK
+[2025-11-04 12:43:25] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('')
+[2025-11-04 12:43:25] FB COMPQ_CLIB INSERT OK
+[2025-11-04 12:43:25] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+                SET CAMPLIB1  = '',           -- 1  Tipo de Capex
+                    CAMPLIB2  = '',           -- 2  Tipo de Gasto
+                    CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                    CAMPLIB4  = '',            -- 4  Zona   (ABREV + NOMBRE)
+                    CAMPLIB5  = '',          -- 5  Supervisor
+                    CAMPLIB6  = '',             -- 6  Técnico
+                    CAMPLIB7  = '',           -- 7  Peso TN
+                    CAMPLIB8  = '',          -- 8  Proyecto
+                    CAMPLIB9  = '',         -- 9  Presupuesto
+                    CAMPLIB10 = '',            -- 10 Garantía
+                    CAMPLIB11 = '',           -- 11 No Económico
+                    CAMPLIB12 = '',          -- 12 Folio Incidencia
+                    CAMPLIB13 = '',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                    CAMPLIB14 = '',        -- 14 Departamento   (⚠️ antes tenías área)
+                    CAMPLIB15 = '',            -- 15 Vehículo
+                    CAMPLIB16 = '',  -- 16 Elaboró
+                    CAMPLIB17 = '',              -- 17 Semana
+                    CAMPLIB18 = '',         -- 18 Gerente
+                    CAMPLIB19 = '',          -- 19 Vuelta
+                    CAMPLIB20 = '',  -- 20 Enviar a (nombre del proveedor)
+                    CAMPLIB22 = '', -- 22 Cuadrilla
+                    CAMPLIB23 = '' -- 23 Comentario libre de mi documento
+                WHERE CLAVE_DOC = ''
+[2025-11-04 12:43:25] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 12:43:25] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+                   SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+                   WHERE ID_TABLA = 57
+[2025-11-04 12:43:25] FB TBLCONTROL OK
+[2025-11-04 12:43:25] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 12:54:36] === INICIO PROCESO CAPEX ===
+[2025-11-04 12:54:36] IP: 10.0.2.2
+[2025-11-04 12:54:36] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 12:54:36] SESSION modulo: 
+[2025-11-04 12:54:36] SESSION nombre: 
+[2025-11-04 12:54:36] SAE empresa: 10
+[2025-11-04 12:54:36] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 12:54:36] POST raw (empresa): (no enviada)
+[2025-11-04 12:54:36] POST keys: 
+[2025-11-04 12:54:36] POST datos (len=0) => 
+[2025-11-04 12:54:36] === Transacción iniciada ===
+[2025-11-04 12:54:36] Generales: []
+[2025-11-04 12:54:36] Partidas count: 0
+[2025-11-04 12:54:36] folioSae= | folioSae2=0 | folioSaeS= | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 12:54:36] subtotal=0 | impuestos=0 | retISR=0 | retIVA=0 | total=0
+[2025-11-04 12:54:36] comentarioDoc=' --' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 12:54:36'
+[2025-11-04 12:54:36] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+                 SET ULT_DOC = '0', FECH_ULT_DOC = '2025-11-04 12:54:36'
+                 WHERE TIP_DOC = 'q' AND SERIE = ''
+[2025-11-04 12:54:36] FB FOLIOSC OK
+[2025-11-04 12:54:36] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 12:54:36] OBS_DOCC ultimo=0, nuevo=1
+[2025-11-04 12:54:36] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (1, ' --')
+[2025-11-04 12:54:36] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 12:54:36] FB COMPQ SQL => INSERT INTO COMPQ10 (
+            TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+            FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+            CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+            IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+            DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+            NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+            TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+            FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+            CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+            IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+            DOC_SIG, FORMAENVIO, METODODEPAGO
+        ) VALUES (
+            'q', '', '', 'E', '',
+            '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+            0, 0, 0, 0, 0,
+            NULL, NULL, NULL, NULL,
+            0, 0, 0, NULL, 1,
+            1, 'S', 'N', 'O',
+            'O', 1, 1, NULL,
+            '2025-11-04 12:54:36', '', 0, 0, 'S',
+            'N', 'N', 0, 0,
+            0, '', '', NULL,
+            NULL, NULL, 'PUE'
+        )
+[2025-11-04 12:54:36] FB COMPQ OK
+[2025-11-04 12:54:36] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('')
+[2025-11-04 12:54:36] FB COMPQ_CLIB INSERT OK
+[2025-11-04 12:54:36] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+                SET CAMPLIB1  = '',           -- 1  Tipo de Capex
+                    CAMPLIB2  = '',           -- 2  Tipo de Gasto
+                    CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                    CAMPLIB4  = '',            -- 4  Zona   (ABREV + NOMBRE)
+                    CAMPLIB5  = '',          -- 5  Supervisor
+                    CAMPLIB6  = '',             -- 6  Técnico
+                    CAMPLIB7  = '',           -- 7  Peso TN
+                    CAMPLIB8  = '',          -- 8  Proyecto
+                    CAMPLIB9  = '',         -- 9  Presupuesto
+                    CAMPLIB10 = '',            -- 10 Garantía
+                    CAMPLIB11 = '',           -- 11 No Económico
+                    CAMPLIB12 = '',          -- 12 Folio Incidencia
+                    CAMPLIB13 = '',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                    CAMPLIB14 = '',        -- 14 Departamento   (⚠️ antes tenías área)
+                    CAMPLIB15 = '',            -- 15 Vehículo
+                    CAMPLIB16 = '',  -- 16 Elaboró
+                    CAMPLIB17 = '',              -- 17 Semana
+                    CAMPLIB18 = '',         -- 18 Gerente
+                    CAMPLIB19 = '',          -- 19 Vuelta
+                    CAMPLIB20 = '',  -- 20 Enviar a (nombre del proveedor)
+                    CAMPLIB22 = '', -- 22 Cuadrilla
+                    CAMPLIB23 = '' -- 23 Comentario libre de mi documento
+                WHERE CLAVE_DOC = ''
+[2025-11-04 12:54:36] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 12:54:36] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+                   SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+                   WHERE ID_TABLA = 57
+[2025-11-04 12:54:36] FB TBLCONTROL OK
+[2025-11-04 12:54:36] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 13:14:51] === INICIO PROCESO CAPEX ===
+[2025-11-04 13:14:51] IP: 10.0.2.2
+[2025-11-04 13:14:51] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 13:14:51] SESSION modulo: 
+[2025-11-04 13:14:51] SESSION nombre: 
+[2025-11-04 13:14:51] SAE empresa: 10
+[2025-11-04 13:14:51] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 13:14:51] POST raw (empresa): (no enviada)
+[2025-11-04 13:14:51] POST keys: 
+[2025-11-04 13:14:51] POST datos (len=0) => 
+[2025-11-04 13:14:51] === Transacción iniciada ===
+[2025-11-04 13:14:51] Generales: {"empresaId":"08","nmem":"10","fecha":"2025-11-04","fechaHoy":"2025-11-04","suRefer":"123","camentarioDoc":"SF-MP-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID001 | ssssssssssssssssss","comentario_doc_libre":"sssssssssssssssssssss","tipoCapex":"Sin Factura","tipoGasto":"Mantenimiento Preventivo","tipoProdSA":"","tipoProve":"COMPVID001","nombreProvedor":"AMATS ELECTRICS SA DE CV","tipoProve_Clave":"COMPVID001","tipoProve_Nombre":"AMATS ELECTRICS SA DE CV","tipoProyec":"PROYECTO VALLE DE GUADALUPE","tipoProyec_Id":"1","tipoProyec_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoPresu":"Presupuesto A1","tipoPresu_Id":1,"tipoPresu_Nombre":"1 - Presupuesto A1","tipoPresu_Monto":"Presupuesto A1","tipoZona":"CIUADAD DE MEXICO CDMX 3","tipoSuper1":"34","tipoSuper1_Clave":"34","tipoSuper1_Texto":"34 - AUDRA ANNETH GAMBOA RODRIGUEZ","tipoSuper1_Nombre":"AUDRA ANNETH GAMBOA RODRIGUEZ","tipoTec":"SONIA VAZQUEZ CRUZ","tipoTec_Texto":"PROVVID004 - SONIA VAZQUEZ CRUZ","toneladas":"34","garantia":"Si","tipoEconomi":"23COXPVG","tipoEconomi_Id":"23COXPVG","tipoEconomi_Clave":"23COXPVG","tipoEconomi_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoInciden":"0023","tipoArea":"COMPRAS Y SERVICIOS","tipoArea_Id":"1","tipoArea_Nombre":"COMPRAS Y SERVICIOS","tipoDepartamento":"Ventas","tipoVehi":"NW4116B","elaboro":"capex","semana":"45","tipoGerente":"805","tipoGerente_Clave":"805","tipoGerente_Texto":"805 - JAIME  AGUILAR NAJERA","tipoGerente_Nombre":"JAIME  AGUILAR NAJERA","tipoVuelta":"112","cuadrilla":"1","enviarAProve":"COMPVID001","enviarAProveNombre":"AMATS ELECTRICS SA DE CV","enviarAProve_Clave":"COMPVID001","enviarAProve_Nombre":"AMATS ELECTRICS SA DE CV","tipoMone":"1","tipoMoneda":"1","tipoMone_Nombre":"Pesos","cambioMoneda":"","fechaAplicacion":"2025-11-04T13:20:57","folioSae":"MP0000001","folioSaeP":"MP","subtotal":150,"retISR":0,"retIVA":0,"impuestos":0,"total":150,"tiempoinicial":"2025-11-04 13:09:38"}
+[2025-11-04 13:14:51] Partidas count: 1
+[2025-11-04 13:14:51] folioSae=MP0000001 | folioSae2=1 | folioSaeS=MP | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 13:14:51] subtotal=150 | impuestos=0 | retISR=0 | retIVA=0 | total=150
+[2025-11-04 13:14:51] comentarioDoc='SF-MP-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID001 | ssssssssssssssssss 45-123-34' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 13:20:57'
+[2025-11-04 13:14:51] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+                 SET ULT_DOC = '1', FECH_ULT_DOC = '2025-11-04 13:14:51'
+                 WHERE TIP_DOC = 'q' AND SERIE = 'MP'
+[2025-11-04 13:14:51] FB FOLIOSC OK
+[2025-11-04 13:14:51] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 13:14:51] OBS_DOCC ultimo=0, nuevo=1
+[2025-11-04 13:14:51] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (1, 'SF-MP-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID001 | ssssssssssssssssss 45-123-34')
+[2025-11-04 13:14:51] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 13:14:51] FB COMPQ SQL => INSERT INTO COMPQ10 (
+            TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+            FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+            CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+            IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+            DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+            NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+            TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+            FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+            CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+            IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+            DOC_SIG, FORMAENVIO, METODODEPAGO
+        ) VALUES (
+            'q', 'MP0000001', 'COMPVID001', 'E', '123',
+            '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+            150, 0, 0, 0, 0,
+            NULL, NULL, NULL, NULL,
+            0, 0, 0, NULL, 1,
+            1, 'S', 'N', 'O',
+            'O', 1, 1, NULL,
+            '2025-11-04 13:20:57', 'MP', 1, 0, 'S',
+            'N', 'N', 0, 0,
+            150, '', '', NULL,
+            NULL, NULL, 'PUE'
+        )
+[2025-11-04 13:14:51] FB COMPQ OK
+[2025-11-04 13:14:51] FB OBS_DOCC INSERT PAR SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (2, 'sssssssss')
+[2025-11-04 13:14:51] FB OBS_DOCC INSERT PAR OK
+[2025-11-04 13:14:51] FB PAR_COMPQ SQL => INSERT INTO PAR_COMPQ10 (
+                CVE_DOC, NUM_PAR, CVE_ART, CANT, PXR, PREC, COST, 
+                IMPU1, IMPU2, IMPU3, IMPU4, IMP1APLA, IMP2APLA, IMP3APLA, IMP4APLA, 
+                TOTIMP1, TOTIMP2, TOTIMP3, TOTIMP4, DESCU, ACT_INV, TIP_CAM, 
+                UNI_VENTA, TIPO_ELEM, TIPO_PROD, CVE_OBS, TOT_PARTIDA
+            ) VALUES (
+                'MP0000001', 1, 'EQUIP1-001', 1, 0, 150, 150,
+                0, 0, 0, 0, 6, 6, 6, 0,
+                0, 0, 0, 0, 0, 0, 1,
+                'pz', 'N', 'P', 2, 150
+            )
+[2025-11-04 13:14:51] FB PAR_COMPQ OK
+[2025-11-04 13:14:51] FB PAR_COMPQ_CLIB SQL => INSERT INTO PAR_COMPQ_CLIB10 (CLAVE_DOC, NUM_PART, CAMPLIB1) 
+                                VALUES ('MP0000001', 1, 'sssssssssssssss')
+[2025-11-04 13:14:51] FB PAR_COMPQ_CLIB OK
+[2025-11-04 13:14:51] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('MP0000001')
+[2025-11-04 13:14:51] FB COMPQ_CLIB INSERT OK
+[2025-11-04 13:14:51] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+                SET CAMPLIB1  = 'Sin Factura',           -- 1  Tipo de Capex
+                    CAMPLIB2  = 'Mantenimiento Preventivo',           -- 2  Tipo de Gasto
+                    CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                    CAMPLIB4  = 'CIUADAD DE MEXICO CDMX 3',            -- 4  Zona   (ABREV + NOMBRE)
+                    CAMPLIB5  = '34 AUDRA ANNETH GAMBOA RODRIGUEZ',          -- 5  Supervisor
+                    CAMPLIB6  = 'SONIA VAZQUEZ CRUZ',             -- 6  Técnico
+                    CAMPLIB7  = '34',           -- 7  Peso TN
+                    CAMPLIB8  = 'PROYECTO VALLE DE GUADALUPE',          -- 8  Proyecto
+                    CAMPLIB9  = 'Presupuesto A1',         -- 9  Presupuesto
+                    CAMPLIB10 = 'Si',            -- 10 Garantía
+                    CAMPLIB11 = '23COXPVG',           -- 11 No Económico
+                    CAMPLIB12 = '0023',          -- 12 Folio Incidencia
+                    CAMPLIB13 = 'COMPRAS Y SERVICIOS',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                    CAMPLIB14 = 'Ventas',        -- 14 Departamento   (⚠️ antes tenías área)
+                    CAMPLIB15 = 'NW4116B',            -- 15 Vehículo
+                    CAMPLIB16 = '',  -- 16 Elaboró
+                    CAMPLIB17 = '45',              -- 17 Semana
+                    CAMPLIB18 = '805',         -- 18 Gerente
+                    CAMPLIB19 = '112',          -- 19 Vuelta
+                    CAMPLIB20 = 'AMATS ELECTRICS SA DE CV',  -- 20 Enviar a (nombre del proveedor)
+                    CAMPLIB22 = '1', -- 22 Cuadrilla
+                    CAMPLIB23 = 'sssssssssssssssssssss' -- 23 Comentario libre de mi documento
+                WHERE CLAVE_DOC = 'MP0000001'
+[2025-11-04 13:14:51] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 13:14:51] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+                   SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+                   WHERE ID_TABLA = 57
+[2025-11-04 13:14:51] FB TBLCONTROL OK
+[2025-11-04 13:14:51] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 13:22:14] === INICIO PROCESO CAPEX ===
+[2025-11-04 13:22:14] IP: 10.0.2.2
+[2025-11-04 13:22:14] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 13:22:14] SESSION modulo: 
+[2025-11-04 13:22:14] SESSION nombre: 
+[2025-11-04 13:22:14] SAE empresa: 10
+[2025-11-04 13:22:14] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 13:22:14] POST raw (empresa): (no enviada)
+[2025-11-04 13:22:14] POST keys: 
+[2025-11-04 13:22:14] POST datos (len=0) => 
+[2025-11-04 13:22:14] === Transacción iniciada ===
+[2025-11-04 13:22:14] Generales: {"empresaId":"08","nmem":"10","fecha":"2025-11-04","fechaHoy":"2025-11-04","suRefer":"123","camentarioDoc":"SF-C-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID002 | obs doc","comentario_doc_libre":"obs doc amplia","tipoCapex":"Sin Factura","tipoGasto":"Compras","tipoProdSA":"","tipoProve":"COMPVID002","nombreProvedor":"CONECTA IT Y ASOCIADOS S DE RL DE CV","tipoProve_Clave":"COMPVID002","tipoProve_Nombre":"CONECTA IT Y ASOCIADOS S DE RL DE CV","tipoProyec":"PROYECTO VALLE DE GUADALUPE","tipoProyec_Id":"1","tipoProyec_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoPresu":"Presupuesto A1","tipoPresu_Id":1,"tipoPresu_Nombre":"1 - Presupuesto A1","tipoPresu_Monto":"Presupuesto A1","tipoZona":"CIUADAD DE MEXICO CDMX 3","tipoSuper1":"34","tipoSuper1_Clave":"34","tipoSuper1_Texto":"34 - AUDRA ANNETH GAMBOA RODRIGUEZ","tipoSuper1_Nombre":"AUDRA ANNETH GAMBOA RODRIGUEZ","tipoTec":"SONIA VAZQUEZ CRUZ","tipoTec_Texto":"PROVVID004 - SONIA VAZQUEZ CRUZ","toneladas":"12","garantia":"Si","tipoEconomi":"23COXPVG","tipoEconomi_Id":"23COXPVG","tipoEconomi_Clave":"23COXPVG","tipoEconomi_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoInciden":"23","tipoArea":"COMPRAS Y SERVICIOS","tipoArea_Id":"1","tipoArea_Nombre":"COMPRAS Y SERVICIOS","tipoDepartamento":"Compras","tipoVehi":"NW4116B","elaboro":"capex","semana":"45","tipoGerente":"805","tipoGerente_Clave":"805","tipoGerente_Texto":"805 - JAIME  AGUILAR NAJERA","tipoGerente_Nombre":"JAIME  AGUILAR NAJERA","tipoVuelta":"112","cuadrilla":"1","enviarAProve":"COMPVID002","enviarAProveNombre":"CONECTA IT Y ASOCIADOS S DE RL DE CV","enviarAProve_Clave":"COMPVID002","enviarAProve_Nombre":"CONECTA IT Y ASOCIADOS S DE RL DE CV","tipoMone":"1","tipoMoneda":"1","tipoMone_Nombre":"Pesos","cambioMoneda":"","fechaAplicacion":"2025-11-04T13:28:19","folioSae":"CO0000001","folioSaeP":"CO","subtotal":200,"retISR":0,"retIVA":0,"impuestos":0,"total":200,"tiempoinicial":"2025-11-04 13:27:29"}
+[2025-11-04 13:22:14] Partidas count: 1
+[2025-11-04 13:22:14] folioSae=CO0000001 | folioSae2=1 | folioSaeS=CO | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 13:22:14] subtotal=200 | impuestos=0 | retISR=0 | retIVA=0 | total=200
+[2025-11-04 13:22:14] comentarioDoc='SF-C-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID002 | obs doc 45-123-12' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 13:28:19'
+[2025-11-04 13:22:14] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+                 SET ULT_DOC = '1', FECH_ULT_DOC = '2025-11-04 13:22:14'
+                 WHERE TIP_DOC = 'q' AND SERIE = 'CO'
+[2025-11-04 13:22:14] FB FOLIOSC OK
+[2025-11-04 13:22:14] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 13:22:14] OBS_DOCC ultimo=2, nuevo=3
+[2025-11-04 13:22:14] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (3, 'SF-C-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID002 | obs doc 45-123-12')
+[2025-11-04 13:22:14] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 13:22:14] FB COMPQ SQL => INSERT INTO COMPQ10 (
+            TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+            FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+            CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+            IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+            DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+            NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+            TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+            FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+            CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+            IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+            DOC_SIG, FORMAENVIO, METODODEPAGO
+        ) VALUES (
+            'q', 'CO0000001', 'COMPVID002', 'E', '123',
+            '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+            200, 0, 0, 0, 0,
+            NULL, NULL, NULL, NULL,
+            0, 0, 0, NULL, 3,
+            1, 'S', 'N', 'O',
+            'O', 1, 1, NULL,
+            '2025-11-04 13:28:19', 'CO', 1, 0, 'S',
+            'N', 'N', 0, 0,
+            200, '', '', NULL,
+            NULL, NULL, 'PUE'
+        )
+[2025-11-04 13:22:14] FB COMPQ OK
+[2025-11-04 13:22:14] FB OBS_DOCC INSERT PAR SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (4, 'Partida')
+[2025-11-04 13:22:14] FB OBS_DOCC INSERT PAR OK
+[2025-11-04 13:22:14] FB PAR_COMPQ SQL => INSERT INTO PAR_COMPQ10 (
+                CVE_DOC, NUM_PAR, CVE_ART, CANT, PXR, PREC, COST, 
+                IMPU1, IMPU2, IMPU3, IMPU4, IMP1APLA, IMP2APLA, IMP3APLA, IMP4APLA, 
+                TOTIMP1, TOTIMP2, TOTIMP3, TOTIMP4, DESCU, ACT_INV, TIP_CAM, 
+                UNI_VENTA, TIPO_ELEM, TIPO_PROD, CVE_OBS, TOT_PARTIDA
+            ) VALUES (
+                'CO0000001', 1, 'EQUIP1-001', 1, 0, 200, 200,
+                0, 0, 0, 0, 6, 6, 6, 0,
+                0, 0, 0, 0, 0, 0, 1,
+                'pz', 'N', 'P', 4, 200
+            )
+[2025-11-04 13:22:14] FB PAR_COMPQ OK
+[2025-11-04 13:22:14] FB PAR_COMPQ_CLIB SQL => INSERT INTO PAR_COMPQ_CLIB10 (CLAVE_DOC, NUM_PART, CAMPLIB1) 
+                                VALUES ('CO0000001', 1, 'partida amplia')
+[2025-11-04 13:22:14] FB PAR_COMPQ_CLIB OK
+[2025-11-04 13:22:14] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('CO0000001')
+[2025-11-04 13:22:14] FB COMPQ_CLIB INSERT OK
+[2025-11-04 13:22:14] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+                SET CAMPLIB1  = 'Sin Factura',           -- 1  Tipo de Capex
+                    CAMPLIB2  = 'Compras',           -- 2  Tipo de Gasto
+                    CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                    CAMPLIB4  = 'CIUADAD DE MEXICO CDMX 3',            -- 4  Zona   (ABREV + NOMBRE)
+                    CAMPLIB5  = '34 AUDRA ANNETH GAMBOA RODRIGUEZ',          -- 5  Supervisor
+                    CAMPLIB6  = 'SONIA VAZQUEZ CRUZ',             -- 6  Técnico
+                    CAMPLIB7  = '12',           -- 7  Peso TN
+                    CAMPLIB8  = 'PROYECTO VALLE DE GUADALUPE',          -- 8  Proyecto
+                    CAMPLIB9  = 'Presupuesto A1',         -- 9  Presupuesto
+                    CAMPLIB10 = 'Si',            -- 10 Garantía
+                    CAMPLIB11 = '23COXPVG',           -- 11 No Económico
+                    CAMPLIB12 = '23',          -- 12 Folio Incidencia
+                    CAMPLIB13 = 'COMPRAS Y SERVICIOS',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                    CAMPLIB14 = 'Compras',        -- 14 Departamento   (⚠️ antes tenías área)
+                    CAMPLIB15 = 'NW4116B',            -- 15 Vehículo
+                    CAMPLIB16 = '',  -- 16 Elaboró
+                    CAMPLIB17 = '45',              -- 17 Semana
+                    CAMPLIB18 = '805',         -- 18 Gerente
+                    CAMPLIB19 = '112',          -- 19 Vuelta
+                    CAMPLIB20 = 'CONECTA IT Y ASOCIADOS S DE RL DE CV',  -- 20 Enviar a (nombre del proveedor)
+                    CAMPLIB22 = '1', -- 22 Cuadrilla
+                    CAMPLIB23 = 'obs doc amplia' -- 23 Comentario libre de mi documento
+                WHERE CLAVE_DOC = 'CO0000001'
+[2025-11-04 13:22:14] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 13:22:14] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+                   SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+                   WHERE ID_TABLA = 57
+[2025-11-04 13:22:14] FB TBLCONTROL OK
+[2025-11-04 13:22:14] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 13:28:14] === INICIO PROCESO CAPEX ===
+[2025-11-04 13:28:14] IP: 10.0.2.2
+[2025-11-04 13:28:14] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 13:28:14] SESSION modulo: 
+[2025-11-04 13:28:14] SESSION nombre: 
+[2025-11-04 13:28:14] SAE empresa: 10
+[2025-11-04 13:28:14] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 13:28:14] POST raw (empresa): (no enviada)
+[2025-11-04 13:28:14] POST keys: 
+[2025-11-04 13:28:14] POST datos (len=0) => 
+[2025-11-04 13:28:14] === Transacción iniciada ===
+[2025-11-04 13:28:14] Generales: {"empresaId":"08","nmem":"10","fecha":"2025-11-04","fechaHoy":"2025-11-04","suRefer":"P003","camentarioDoc":"SF-C-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID001 | sssssssssss","comentario_doc_libre":"ssssssssssssssssssssssssssssssssssssssssssss","tipoCapex":"Sin Factura","tipoGasto":"Compras","tipoProdSA":"","tipoProve":"COMPVID001","nombreProvedor":"AMATS ELECTRICS SA DE CV","tipoProve_Clave":"COMPVID001","tipoProve_Nombre":"AMATS ELECTRICS SA DE CV","tipoProyec":"PROYECTO VALLE DE GUADALUPE","tipoProyec_Id":"1","tipoProyec_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoPresu":"Presupuesto A1","tipoPresu_Id":1,"tipoPresu_Nombre":"1 - Presupuesto A1","tipoPresu_Monto":"Presupuesto A1","tipoZona":"CIUADAD DE MEXICO CDMX 3","tipoSuper1":"34","tipoSuper1_Clave":"34","tipoSuper1_Texto":"34 - AUDRA ANNETH GAMBOA RODRIGUEZ","tipoSuper1_Nombre":"AUDRA ANNETH GAMBOA RODRIGUEZ","tipoTec":"SONIA VAZQUEZ CRUZ","tipoTec_Texto":"PROVVID004 - SONIA VAZQUEZ CRUZ","toneladas":"12","garantia":"Si","tipoEconomi":"23COXPVG","tipoEconomi_Id":"23COXPVG","tipoEconomi_Clave":"23COXPVG","tipoEconomi_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoInciden":"23","tipoArea":"COMPRAS Y SERVICIOS","tipoArea_Id":"1","tipoArea_Nombre":"COMPRAS Y SERVICIOS","tipoDepartamento":"Ventas","tipoVehi":"NW4116B","elaboro":"capex","semana":"45","tipoGerente":"805","tipoGerente_Clave":"805","tipoGerente_Texto":"805 - JAIME  AGUILAR NAJERA","tipoGerente_Nombre":"JAIME  AGUILAR NAJERA","tipoVuelta":"112","cuadrilla":"1","enviarAProve":"Clave","enviarAProveNombre":"Nombre","enviarAProve_Clave":"Clave","enviarAProve_Nombre":"Nombre","tipoMone":"1","tipoMoneda":"1","tipoMone_Nombre":"Pesos","cambioMoneda":"","fechaAplicacion":"2025-11-04T13:34:20","folioSae":"CO0000001","folioSaeP":"CO","subtotal":150,"retISR":0,"retIVA":0,"impuestos":0,"total":150,"tiempoinicial":"2025-11-04 13:33:50"}
+[2025-11-04 13:28:14] Partidas count: 1
+[2025-11-04 13:28:14] folioSae=CO0000001 | folioSae2=1 | folioSaeS=CO | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 13:28:14] subtotal=150 | impuestos=0 | retISR=0 | retIVA=0 | total=150
+[2025-11-04 13:28:14] comentarioDoc='SF-C-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID001 | sssssssssss 45-P003-12' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 13:34:20'
+[2025-11-04 13:28:14] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+                 SET ULT_DOC = '1', FECH_ULT_DOC = '2025-11-04 13:28:14'
+                 WHERE TIP_DOC = 'q' AND SERIE = 'CO'
+[2025-11-04 13:28:14] FB FOLIOSC OK
+[2025-11-04 13:28:14] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 13:28:16] OBS_DOCC ultimo=0, nuevo=1
+[2025-11-04 13:28:16] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (1, 'SF-C-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID001 | sssssssssss 45-P003-12')
+[2025-11-04 13:28:17] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 13:28:17] FB COMPQ SQL => INSERT INTO COMPQ10 (
+            TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+            FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+            CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+            IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+            DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+            NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+            TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+            FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+            CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+            IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+            DOC_SIG, FORMAENVIO, METODODEPAGO
+        ) VALUES (
+            'q', 'CO0000001', 'COMPVID001', 'E', 'P003',
+            '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+            150, 0, 0, 0, 0,
+            NULL, NULL, NULL, NULL,
+            0, 0, 0, NULL, 1,
+            1, 'S', 'N', 'O',
+            'O', 1, 1, NULL,
+            '2025-11-04 13:34:20', 'CO', 1, 0, 'S',
+            'N', 'N', 0, 0,
+            150, '', '', NULL,
+            NULL, NULL, 'PUE'
+        )
+[2025-11-04 13:28:17] FB COMPQ OK
+[2025-11-04 13:28:17] FB OBS_DOCC INSERT PAR SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (2, 'ssssssss')
+[2025-11-04 13:28:17] FB OBS_DOCC INSERT PAR OK
+[2025-11-04 13:28:17] FB PAR_COMPQ SQL => INSERT INTO PAR_COMPQ10 (
+                CVE_DOC, NUM_PAR, CVE_ART, CANT, PXR, PREC, COST, 
+                IMPU1, IMPU2, IMPU3, IMPU4, IMP1APLA, IMP2APLA, IMP3APLA, IMP4APLA, 
+                TOTIMP1, TOTIMP2, TOTIMP3, TOTIMP4, DESCU, ACT_INV, TIP_CAM, 
+                UNI_VENTA, TIPO_ELEM, TIPO_PROD, CVE_OBS, TOT_PARTIDA
+            ) VALUES (
+                'CO0000001', 1, 'EQUIP1-003', 1, 0, 150, 150,
+                0, 0, 0, 0, 6, 6, 6, 0,
+                0, 0, 0, 0, 0, 0, 1,
+                'pz', 'N', 'P', 2, 150
+            )
+[2025-11-04 13:28:17] FB PAR_COMPQ OK
+[2025-11-04 13:28:17] FB PAR_COMPQ_CLIB SQL => INSERT INTO PAR_COMPQ_CLIB10 (CLAVE_DOC, NUM_PART, CAMPLIB1) 
+                                VALUES ('CO0000001', 1, 'ssssssssssssssssssss')
+[2025-11-04 13:28:17] FB PAR_COMPQ_CLIB OK
+[2025-11-04 13:28:17] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('CO0000001')
+[2025-11-04 13:28:17] FB COMPQ_CLIB INSERT OK
+[2025-11-04 13:28:17] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+                SET CAMPLIB1  = 'Sin Factura',           -- 1  Tipo de Capex
+                    CAMPLIB2  = 'Compras',           -- 2  Tipo de Gasto
+                    CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                    CAMPLIB4  = 'CIUADAD DE MEXICO CDMX 3',            -- 4  Zona   (ABREV + NOMBRE)
+                    CAMPLIB5  = '34 AUDRA ANNETH GAMBOA RODRIGUEZ',          -- 5  Supervisor
+                    CAMPLIB6  = 'SONIA VAZQUEZ CRUZ',             -- 6  Técnico
+                    CAMPLIB7  = '12',           -- 7  Peso TN
+                    CAMPLIB8  = 'PROYECTO VALLE DE GUADALUPE',          -- 8  Proyecto
+                    CAMPLIB9  = 'Presupuesto A1',         -- 9  Presupuesto
+                    CAMPLIB10 = 'Si',            -- 10 Garantía
+                    CAMPLIB11 = '23COXPVG',           -- 11 No Económico
+                    CAMPLIB12 = '23',          -- 12 Folio Incidencia
+                    CAMPLIB13 = 'COMPRAS Y SERVICIOS',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                    CAMPLIB14 = 'Ventas',        -- 14 Departamento   (⚠️ antes tenías área)
+                    CAMPLIB15 = 'NW4116B',            -- 15 Vehículo
+                    CAMPLIB16 = '',  -- 16 Elaboró
+                    CAMPLIB17 = '45',              -- 17 Semana
+                    CAMPLIB18 = '805',         -- 18 Gerente
+                    CAMPLIB19 = '112',          -- 19 Vuelta
+                    CAMPLIB20 = 'Nombre',  -- 20 Enviar a (nombre del proveedor)
+                    CAMPLIB22 = '1', -- 22 Cuadrilla
+                    CAMPLIB23 = 'ssssssssssssssssssssssssssssssssssssssssssss' -- 23 Comentario libre de mi documento
+                WHERE CLAVE_DOC = 'CO0000001'
+[2025-11-04 13:28:17] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 13:28:17] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+                   SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+                   WHERE ID_TABLA = 57
+[2025-11-04 13:28:17] FB TBLCONTROL OK
+[2025-11-04 13:28:17] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 13:38:06] === INICIO PROCESO CAPEX ===
+[2025-11-04 13:38:06] IP: 10.0.2.2
+[2025-11-04 13:38:06] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 13:38:06] SESSION modulo: 
+[2025-11-04 13:38:06] SESSION nombre: 
+[2025-11-04 13:38:06] SAE empresa: 10
+[2025-11-04 13:38:06] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 13:38:06] POST raw (empresa): (no enviada)
+[2025-11-04 13:38:06] POST keys: 
+[2025-11-04 13:38:06] POST datos (len=0) => 
+[2025-11-04 13:38:06] === Transacción iniciada ===
+[2025-11-04 13:38:06] Generales: {"empresaId":"08","nmem":"10","fecha":"2025-11-04","fechaHoy":"2025-11-04","suRefer":"P003","camentarioDoc":"SF-C-CIUADAD DE MEXICO CDMX 3-504-SV-COMPVID001 | ddddddddddddd","comentario_doc_libre":"ddddddddddddddddddddddddddddddddddd","tipoCapex":"Sin Factura","tipoGasto":"Compras","tipoProdSA":"","tipoProve":"COMPVID001","nombreProvedor":"AMATS ELECTRICS SA DE CV","tipoProve_Clave":"COMPVID001","tipoProve_Nombre":"AMATS ELECTRICS SA DE CV","tipoProyec":"PROYECTO VALLE DE GUADALUPE","tipoProyec_Id":"1","tipoProyec_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoPresu":"Presupuesto A1","tipoPresu_Id":1,"tipoPresu_Nombre":"1 - Presupuesto A1","tipoPresu_Monto":"Presupuesto A1","tipoZona":"CIUADAD DE MEXICO CDMX 3","tipoSuper1":"504","tipoSuper1_Clave":"504","tipoSuper1_Texto":"504 - EDUARDO RAMIREZ RAMIREZ","tipoSuper1_Nombre":"EDUARDO RAMIREZ RAMIREZ","tipoTec":"SONIA VAZQUEZ CRUZ","tipoTec_Texto":"PROVVID004 - SONIA VAZQUEZ CRUZ","toneladas":"34","garantia":"Si","tipoEconomi":"23COXPVG","tipoEconomi_Id":"23COXPVG","tipoEconomi_Clave":"23COXPVG","tipoEconomi_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoInciden":"23","tipoArea":"COMPRAS Y SERVICIOS","tipoArea_Id":"1","tipoArea_Nombre":"COMPRAS Y SERVICIOS","tipoDepartamento":"Ventas","tipoVehi":"NW4116B","elaboro":"capex","semana":"45","tipoGerente":"805","tipoGerente_Clave":"805","tipoGerente_Texto":"805 - JAIME  AGUILAR NAJERA","tipoGerente_Nombre":"JAIME  AGUILAR NAJERA","tipoVuelta":"112","cuadrilla":"1","enviarAProve":"COMPVID001","enviarAProveNombre":"AMATS ELECTRICS SA DE CV","enviarAProve_Clave":"COMPVID001","enviarAProve_Nombre":"AMATS ELECTRICS SA DE CV","tipoMone":"1","tipoMoneda":"1","tipoMone_Nombre":"Pesos","cambioMoneda":"","fechaAplicacion":"2025-11-04T13:44:11","folioSae":"CO0000001","folioSaeP":"CO","subtotal":500,"retISR":0,"retIVA":0,"impuestos":0,"total":500,"tiempoinicial":"2025-11-04 13:43:28"}
+[2025-11-04 13:38:06] Partidas count: 1
+[2025-11-04 13:38:06] folioSae=CO0000001 | folioSae2=1 | folioSaeS=CO | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 13:38:06] subtotal=500 | impuestos=0 | retISR=0 | retIVA=0 | total=500
+[2025-11-04 13:38:06] comentarioDoc='SF-C-CIUADAD DE MEXICO CDMX 3-504-SV-COMPVID001 | ddddddddddddd 45-P003-34' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 13:44:11'
+[2025-11-04 13:38:06] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+                 SET ULT_DOC = '1', FECH_ULT_DOC = '2025-11-04 13:38:06'
+                 WHERE TIP_DOC = 'q' AND SERIE = 'CO'
+[2025-11-04 13:38:06] FB FOLIOSC OK
+[2025-11-04 13:38:06] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 13:38:06] OBS_DOCC ultimo=0, nuevo=1
+[2025-11-04 13:38:06] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (1, 'SF-C-CIUADAD DE MEXICO CDMX 3-504-SV-COMPVID001 | ddddddddddddd 45-P003-34')
+[2025-11-04 13:38:06] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 13:38:06] FB COMPQ SQL => INSERT INTO COMPQ10 (
+            TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+            FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+            CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+            IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+            DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+            NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+            TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+            FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+            CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+            IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+            DOC_SIG, FORMAENVIO, METODODEPAGO
+        ) VALUES (
+            'q', 'CO0000001', 'COMPVID001', 'E', 'P003',
+            '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+            500, 0, 0, 0, 0,
+            NULL, NULL, NULL, NULL,
+            0, 0, 0, NULL, 1,
+            1, 'S', 'N', 'O',
+            'O', 1, 1, NULL,
+            '2025-11-04 13:44:11', 'CO', 1, 0, 'S',
+            'N', 'N', 0, 0,
+            500, '', '', NULL,
+            NULL, NULL, 'PUE'
+        )
+[2025-11-04 13:38:06] FB COMPQ OK
+[2025-11-04 13:38:06] FB OBS_DOCC INSERT PAR SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (2, 'aaaaaaaaaaaaaa')
+[2025-11-04 13:38:06] FB OBS_DOCC INSERT PAR OK
+[2025-11-04 13:38:06] FB PAR_COMPQ SQL => INSERT INTO PAR_COMPQ10 (
+                CVE_DOC, NUM_PAR, CVE_ART, CANT, PXR, PREC, COST, 
+                IMPU1, IMPU2, IMPU3, IMPU4, IMP1APLA, IMP2APLA, IMP3APLA, IMP4APLA, 
+                TOTIMP1, TOTIMP2, TOTIMP3, TOTIMP4, DESCU, ACT_INV, TIP_CAM, 
+                UNI_VENTA, TIPO_ELEM, TIPO_PROD, CVE_OBS, TOT_PARTIDA
+            ) VALUES (
+                'CO0000001', 1, 'EQUIP1-003', 1, 0, 500, 500,
+                0, 0, 0, 0, 6, 6, 6, 0,
+                0, 0, 0, 0, 0, 0, 1,
+                'pz', 'N', 'P', 2, 500
+            )
+[2025-11-04 13:38:06] FB PAR_COMPQ OK
+[2025-11-04 13:38:06] FB PAR_COMPQ_CLIB SQL => INSERT INTO PAR_COMPQ_CLIB10 (CLAVE_DOC, NUM_PART, CAMPLIB1) 
+                                VALUES ('CO0000001', 1, 'aaaaaaaaaaaaaaaaaaaaaaaaaa')
+[2025-11-04 13:38:06] FB PAR_COMPQ_CLIB OK
+[2025-11-04 13:38:06] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('CO0000001')
+[2025-11-04 13:38:06] FB COMPQ_CLIB INSERT OK
+[2025-11-04 13:38:06] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+                SET CAMPLIB1  = 'Sin Factura',           -- 1  Tipo de Capex
+                    CAMPLIB2  = 'Compras',           -- 2  Tipo de Gasto
+                    CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                    CAMPLIB4  = 'CIUADAD DE MEXICO CDMX 3',            -- 4  Zona   (ABREV + NOMBRE)
+                    CAMPLIB5  = '504 EDUARDO RAMIREZ RAMIREZ',          -- 5  Supervisor
+                    CAMPLIB6  = 'SONIA VAZQUEZ CRUZ',             -- 6  Técnico
+                    CAMPLIB7  = '34',           -- 7  Peso TN
+                    CAMPLIB8  = 'PROYECTO VALLE DE GUADALUPE',          -- 8  Proyecto
+                    CAMPLIB9  = 'Presupuesto A1',         -- 9  Presupuesto
+                    CAMPLIB10 = 'Si',            -- 10 Garantía
+                    CAMPLIB11 = '23COXPVG',           -- 11 No Económico
+                    CAMPLIB12 = '23',          -- 12 Folio Incidencia
+                    CAMPLIB13 = 'COMPRAS Y SERVICIOS',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                    CAMPLIB14 = 'Ventas',        -- 14 Departamento   (⚠️ antes tenías área)
+                    CAMPLIB15 = 'NW4116B',            -- 15 Vehículo
+                    CAMPLIB16 = '',  -- 16 Elaboró
+                    CAMPLIB17 = '45',              -- 17 Semana
+                    CAMPLIB18 = '805',         -- 18 Gerente
+                    CAMPLIB19 = '112',          -- 19 Vuelta
+                    CAMPLIB20 = 'AMATS ELECTRICS SA DE CV',  -- 20 Enviar a (nombre del proveedor)
+                    CAMPLIB22 = '1', -- 22 Cuadrilla
+                    CAMPLIB23 = 'ddddddddddddddddddddddddddddddddddd' -- 23 Comentario libre de mi documento
+                WHERE CLAVE_DOC = 'CO0000001'
+[2025-11-04 13:38:06] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 13:38:06] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+                   SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+                   WHERE ID_TABLA = 57
+[2025-11-04 13:38:06] FB TBLCONTROL OK
+[2025-11-04 13:38:06] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 13:47:48] === INICIO PROCESO CAPEX ===
+[2025-11-04 13:47:48] IP: 10.0.2.2
+[2025-11-04 13:47:48] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 13:47:48] SESSION modulo: 
+[2025-11-04 13:47:48] SESSION nombre: 
+[2025-11-04 13:47:48] SAE empresa: 10
+[2025-11-04 13:47:48] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 13:47:48] POST raw (empresa): (no enviada)
+[2025-11-04 13:47:48] POST keys: 
+[2025-11-04 13:47:48] POST datos (len=0) => 
+[2025-11-04 13:47:48] === Transacción iniciada ===
+[2025-11-04 13:47:48] Generales: {"empresaId":"08","nmem":"10","fecha":"2025-11-04","fechaHoy":"2025-11-04","suRefer":"123","camentarioDoc":"CF-MP-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID001 | observacion","comentario_doc_libre":"obaservacion larga","tipoCapex":"Con Factura","tipoGasto":"Mantenimiento Preventivo","tipoProdSA":"","tipoProve":"COMPVID001","nombreProvedor":"AMATS ELECTRICS SA DE CV","tipoProve_Clave":"COMPVID001","tipoProve_Nombre":"AMATS ELECTRICS SA DE CV","tipoProyec":"PROYECTO VALLE DE GUADALUPE","tipoProyec_Id":"1","tipoProyec_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoPresu":"Presupuesto A1","tipoPresu_Id":1,"tipoPresu_Nombre":"1 - Presupuesto A1","tipoPresu_Monto":"Presupuesto A1","tipoZona":"CIUADAD DE MEXICO CDMX 3","tipoSuper1":"34","tipoSuper1_Clave":"34","tipoSuper1_Texto":"34 - AUDRA ANNETH GAMBOA RODRIGUEZ","tipoSuper1_Nombre":"AUDRA ANNETH GAMBOA RODRIGUEZ","tipoTec":"SONIA VAZQUEZ CRUZ","tipoTec_Texto":"PROVVID004 - SONIA VAZQUEZ CRUZ","toneladas":"34","garantia":"Si","tipoEconomi":"23COXPVG","tipoEconomi_Id":"23COXPVG","tipoEconomi_Clave":"23COXPVG","tipoEconomi_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoInciden":"0023","tipoArea":"COMPRAS Y SERVICIOS","tipoArea_Id":"1","tipoArea_Nombre":"COMPRAS Y SERVICIOS","tipoDepartamento":"prueba","tipoVehi":"NW4116B","elaboro":"capex","semana":"45","tipoGerente":"805","tipoGerente_Clave":"805","tipoGerente_Texto":"805 - JAIME  AGUILAR NAJERA","tipoGerente_Nombre":"JAIME  AGUILAR NAJERA","tipoVuelta":"112","cuadrilla":"1","enviarAProve":"COMPVID001","enviarAProveNombre":"AMATS ELECTRICS SA DE CV","enviarAProve_Clave":"COMPVID001","enviarAProve_Nombre":"AMATS ELECTRICS SA DE CV","tipoMone":"1","tipoMoneda":"1","tipoMone_Nombre":"Pesos","cambioMoneda":"","fechaAplicacion":"2025-11-04T13:53:54","folioSae":"MP0000001","folioSaeP":"MP","subtotal":100,"retISR":0,"retIVA":0,"impuestos":16,"total":116,"tiempoinicial":"2025-11-04 13:53:19"}
+[2025-11-04 13:47:48] Partidas count: 1
+[2025-11-04 13:47:48] folioSae=MP0000001 | folioSae2=1 | folioSaeS=MP | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 13:47:48] subtotal=100 | impuestos=16 | retISR=0 | retIVA=0 | total=116
+[2025-11-04 13:47:48] comentarioDoc='CF-MP-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID001 | observacion 45-123-34' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 13:53:54'
+[2025-11-04 13:47:48] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+                 SET ULT_DOC = '1', FECH_ULT_DOC = '2025-11-04 13:47:48'
+                 WHERE TIP_DOC = 'q' AND SERIE = 'MP'
+[2025-11-04 13:47:48] FB FOLIOSC OK
+[2025-11-04 13:47:48] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 13:47:48] OBS_DOCC ultimo=2, nuevo=3
+[2025-11-04 13:47:48] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (3, 'CF-MP-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID001 | observacion 45-123-34')
+[2025-11-04 13:47:48] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 13:47:48] FB COMPQ SQL => INSERT INTO COMPQ10 (
+            TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+            FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+            CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+            IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+            DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+            NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+            TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+            FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+            CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+            IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+            DOC_SIG, FORMAENVIO, METODODEPAGO
+        ) VALUES (
+            'q', 'MP0000001', 'COMPVID001', 'E', '123',
+            '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+            100, 0, 0, 0, 16,
+            NULL, NULL, NULL, NULL,
+            0, 0, 0, NULL, 3,
+            1, 'S', 'N', 'O',
+            'O', 1, 1, NULL,
+            '2025-11-04 13:53:54', 'MP', 1, 0, 'S',
+            'N', 'N', 0, 0,
+            116, '', '', NULL,
+            NULL, NULL, 'PUE'
+        )
+[2025-11-04 13:47:48] FB COMPQ OK
+[2025-11-04 13:47:48] FB OBS_DOCC INSERT PAR SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (4, 'partida ')
+[2025-11-04 13:47:48] FB OBS_DOCC INSERT PAR OK
+[2025-11-04 13:47:48] FB PAR_COMPQ SQL => INSERT INTO PAR_COMPQ10 (
+                CVE_DOC, NUM_PAR, CVE_ART, CANT, PXR, PREC, COST, 
+                IMPU1, IMPU2, IMPU3, IMPU4, IMP1APLA, IMP2APLA, IMP3APLA, IMP4APLA, 
+                TOTIMP1, TOTIMP2, TOTIMP3, TOTIMP4, DESCU, ACT_INV, TIP_CAM, 
+                UNI_VENTA, TIPO_ELEM, TIPO_PROD, CVE_OBS, TOT_PARTIDA
+            ) VALUES (
+                'MP0000001', 1, 'EQUIP1-002', 1, 0, 100, 100,
+                0, 0, 0, 16, 6, 6, 6, 0,
+                0, 0, 0, 0, 0, 0, 1,
+                'pz', 'N', 'P', 4, 100
+            )
+[2025-11-04 13:47:48] FB PAR_COMPQ OK
+[2025-11-04 13:47:48] FB PAR_COMPQ_CLIB SQL => INSERT INTO PAR_COMPQ_CLIB10 (CLAVE_DOC, NUM_PART, CAMPLIB1) 
+                                VALUES ('MP0000001', 1, 'partida larga')
+[2025-11-04 13:47:48] FB PAR_COMPQ_CLIB OK
+[2025-11-04 13:47:48] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('MP0000001')
+[2025-11-04 13:47:48] FB COMPQ_CLIB INSERT OK
+[2025-11-04 13:47:48] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+                SET CAMPLIB1  = 'Con Factura',           -- 1  Tipo de Capex
+                    CAMPLIB2  = 'Mantenimiento Preventivo',           -- 2  Tipo de Gasto
+                    CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                    CAMPLIB4  = 'CIUADAD DE MEXICO CDMX 3',            -- 4  Zona   (ABREV + NOMBRE)
+                    CAMPLIB5  = '34 AUDRA ANNETH GAMBOA RODRIGUEZ',          -- 5  Supervisor
+                    CAMPLIB6  = 'SONIA VAZQUEZ CRUZ',             -- 6  Técnico
+                    CAMPLIB7  = '34',           -- 7  Peso TN
+                    CAMPLIB8  = 'PROYECTO VALLE DE GUADALUPE',          -- 8  Proyecto
+                    CAMPLIB9  = 'Presupuesto A1',         -- 9  Presupuesto
+                    CAMPLIB10 = 'Si',            -- 10 Garantía
+                    CAMPLIB11 = '23COXPVG',           -- 11 No Económico
+                    CAMPLIB12 = '0023',          -- 12 Folio Incidencia
+                    CAMPLIB13 = 'COMPRAS Y SERVICIOS',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                    CAMPLIB14 = 'prueba',        -- 14 Departamento   (⚠️ antes tenías área)
+                    CAMPLIB15 = 'NW4116B',            -- 15 Vehículo
+                    CAMPLIB16 = '',  -- 16 Elaboró
+                    CAMPLIB17 = '45',              -- 17 Semana
+                    CAMPLIB18 = '805',         -- 18 Gerente
+                    CAMPLIB19 = '112',          -- 19 Vuelta
+                    CAMPLIB20 = 'AMATS ELECTRICS SA DE CV',  -- 20 Enviar a (nombre del proveedor)
+                    CAMPLIB22 = '1', -- 22 Cuadrilla
+                    CAMPLIB23 = 'obaservacion larga' -- 23 Comentario libre de mi documento
+                WHERE CLAVE_DOC = 'MP0000001'
+[2025-11-04 13:47:48] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 13:47:48] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+                   SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+                   WHERE ID_TABLA = 57
+[2025-11-04 13:47:48] FB TBLCONTROL OK
+[2025-11-04 13:47:48] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 13:54:33] === INICIO PROCESO CAPEX ===
+[2025-11-04 13:54:33] IP: 10.0.2.2
+[2025-11-04 13:54:33] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 13:54:33] SESSION modulo: 
+[2025-11-04 13:54:33] SESSION nombre: 
+[2025-11-04 13:54:33] SAE empresa: 10
+[2025-11-04 13:54:33] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 13:54:33] POST raw (empresa): (no enviada)
+[2025-11-04 13:54:33] POST keys: 
+[2025-11-04 13:54:33] POST datos (len=0) => 
+[2025-11-04 13:54:33] === Transacción iniciada ===
+[2025-11-04 13:54:33] Generales: {"empresaId":"08","nmem":"10","fecha":"2025-11-04","fechaHoy":"2025-11-04","suRefer":"MTC001","camentarioDoc":"SF-MC-CIUADAD DE MEXICO CDMX 3-34-SV- | wwwwwwwww","comentario_doc_libre":"wwwwwwwwwwwwwwwwwwwwwwwwwwwwwww","tipoCapex":"Sin Factura","tipoGasto":"Mantenimiento Correctivo","tipoProdSA":"","tipoProve":"","nombreProvedor":"","tipoProve_Clave":"","tipoProve_Nombre":"","tipoProyec":"PROYECTO VALLE DE GUADALUPE","tipoProyec_Id":"1","tipoProyec_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoPresu":"Presupuesto A1","tipoPresu_Id":1,"tipoPresu_Nombre":"1 - Presupuesto A1","tipoPresu_Monto":"Presupuesto A1","tipoZona":"CIUADAD DE MEXICO CDMX 3","tipoSuper1":"34","tipoSuper1_Clave":"34","tipoSuper1_Texto":"34 - AUDRA ANNETH GAMBOA RODRIGUEZ","tipoSuper1_Nombre":"AUDRA ANNETH GAMBOA RODRIGUEZ","tipoTec":"SONIA VAZQUEZ CRUZ","tipoTec_Texto":"PROVVID004 - SONIA VAZQUEZ CRUZ","toneladas":"34","garantia":"Si","tipoEconomi":"23COXPVG","tipoEconomi_Id":"23COXPVG","tipoEconomi_Clave":"23COXPVG","tipoEconomi_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoInciden":"23","tipoArea":"COMPRAS Y SERVICIOS","tipoArea_Id":"1","tipoArea_Nombre":"COMPRAS Y SERVICIOS","tipoDepartamento":"Ventas","tipoVehi":"NW4116B","elaboro":"capex","semana":"45","tipoGerente":"805","tipoGerente_Clave":"805","tipoGerente_Texto":"805 - JAIME  AGUILAR NAJERA","tipoGerente_Nombre":"JAIME  AGUILAR NAJERA","tipoVuelta":"112","cuadrilla":"1","enviarAProve":"Clave","enviarAProveNombre":"Nombre","enviarAProve_Clave":"Clave","enviarAProve_Nombre":"Nombre","tipoMone":"1","tipoMoneda":"1","tipoMone_Nombre":"Pesos","cambioMoneda":"","fechaAplicacion":"2025-11-04T14:00:39","folioSae":"MC0000001","folioSaeP":"MC","subtotal":100,"retISR":0,"retIVA":0,"impuestos":0,"total":100,"tiempoinicial":"2025-11-04 14:00:01"}
+[2025-11-04 13:54:33] Partidas count: 1
+[2025-11-04 13:54:33] folioSae=MC0000001 | folioSae2=1 | folioSaeS=MC | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 13:54:33] subtotal=100 | impuestos=0 | retISR=0 | retIVA=0 | total=100
+[2025-11-04 13:54:33] comentarioDoc='SF-MC-CIUADAD DE MEXICO CDMX 3-34-SV- | wwwwwwwww 45-MTC001-34' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 14:00:39'
+[2025-11-04 13:54:33] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+                 SET ULT_DOC = '1', FECH_ULT_DOC = '2025-11-04 13:54:33'
+                 WHERE TIP_DOC = 'q' AND SERIE = 'MC'
+[2025-11-04 13:54:33] FB FOLIOSC OK
+[2025-11-04 13:54:33] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 13:54:33] OBS_DOCC ultimo=4, nuevo=5
+[2025-11-04 13:54:33] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (5, 'SF-MC-CIUADAD DE MEXICO CDMX 3-34-SV- | wwwwwwwww 45-MTC001-34')
+[2025-11-04 13:54:33] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 13:54:33] FB COMPQ SQL => INSERT INTO COMPQ10 (
+            TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+            FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+            CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+            IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+            DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+            NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+            TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+            FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+            CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+            IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+            DOC_SIG, FORMAENVIO, METODODEPAGO
+        ) VALUES (
+            'q', 'MC0000001', '', 'E', 'MTC001',
+            '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+            100, 0, 0, 0, 0,
+            NULL, NULL, NULL, NULL,
+            0, 0, 0, NULL, 5,
+            1, 'S', 'N', 'O',
+            'O', 1, 1, NULL,
+            '2025-11-04 14:00:39', 'MC', 1, 0, 'S',
+            'N', 'N', 0, 0,
+            100, '', '', NULL,
+            NULL, NULL, 'PUE'
+        )
+[2025-11-04 13:54:33] FB COMPQ OK
+[2025-11-04 13:54:33] FB OBS_DOCC INSERT PAR SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (6, 'Garantía, aaaaaaaaaa')
+[2025-11-04 13:54:33] FB OBS_DOCC INSERT PAR OK
+[2025-11-04 13:54:33] FB PAR_COMPQ SQL => INSERT INTO PAR_COMPQ10 (
+                CVE_DOC, NUM_PAR, CVE_ART, CANT, PXR, PREC, COST, 
+                IMPU1, IMPU2, IMPU3, IMPU4, IMP1APLA, IMP2APLA, IMP3APLA, IMP4APLA, 
+                TOTIMP1, TOTIMP2, TOTIMP3, TOTIMP4, DESCU, ACT_INV, TIP_CAM, 
+                UNI_VENTA, TIPO_ELEM, TIPO_PROD, CVE_OBS, TOT_PARTIDA
+            ) VALUES (
+                'MC0000001', 1, 'EQUIP1-001', 1, 0, 100, 100,
+                0, 0, 0, 0, 6, 6, 6, 0,
+                0, 0, 0, 0, 0, 0, 1,
+                'pz', 'N', 'P', 6, 100
+            )
+[2025-11-04 13:54:33] FB PAR_COMPQ OK
+[2025-11-04 13:54:33] FB PAR_COMPQ_CLIB SQL => INSERT INTO PAR_COMPQ_CLIB10 (CLAVE_DOC, NUM_PART, CAMPLIB1) 
+                                VALUES ('MC0000001', 1, 'aaaaaaaaaaaaaaaaa')
+[2025-11-04 13:54:33] FB PAR_COMPQ_CLIB OK
+[2025-11-04 13:54:33] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('MC0000001')
+[2025-11-04 13:54:33] FB COMPQ_CLIB INSERT OK
+[2025-11-04 13:54:33] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+                SET CAMPLIB1  = 'Sin Factura',           -- 1  Tipo de Capex
+                    CAMPLIB2  = 'Mantenimiento Correctivo',           -- 2  Tipo de Gasto
+                    CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                    CAMPLIB4  = 'CIUADAD DE MEXICO CDMX 3',            -- 4  Zona   (ABREV + NOMBRE)
+                    CAMPLIB5  = '34 AUDRA ANNETH GAMBOA RODRIGUEZ',          -- 5  Supervisor
+                    CAMPLIB6  = 'SONIA VAZQUEZ CRUZ',             -- 6  Técnico
+                    CAMPLIB7  = '34',           -- 7  Peso TN
+                    CAMPLIB8  = 'PROYECTO VALLE DE GUADALUPE',          -- 8  Proyecto
+                    CAMPLIB9  = 'Presupuesto A1',         -- 9  Presupuesto
+                    CAMPLIB10 = 'Si',            -- 10 Garantía
+                    CAMPLIB11 = '23COXPVG',           -- 11 No Económico
+                    CAMPLIB12 = '23',          -- 12 Folio Incidencia
+                    CAMPLIB13 = 'COMPRAS Y SERVICIOS',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                    CAMPLIB14 = 'Ventas',        -- 14 Departamento   (⚠️ antes tenías área)
+                    CAMPLIB15 = 'NW4116B',            -- 15 Vehículo
+                    CAMPLIB16 = '2',  -- 16 Elaboró
+                    CAMPLIB17 = '45',              -- 17 Semana
+                    CAMPLIB18 = '805',         -- 18 Gerente
+                    CAMPLIB19 = '112',          -- 19 Vuelta
+                    CAMPLIB20 = 'Nombre',  -- 20 Enviar a (nombre del proveedor)
+                    CAMPLIB22 = '1', -- 22 Cuadrilla
+                    CAMPLIB23 = 'wwwwwwwwwwwwwwwwwwwwwwwwwwwwwww' -- 23 Comentario libre de mi documento
+                WHERE CLAVE_DOC = 'MC0000001'
+[2025-11-04 13:54:33] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 13:54:33] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+                   SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+                   WHERE ID_TABLA = 57
+[2025-11-04 13:54:33] FB TBLCONTROL OK
+[2025-11-04 13:54:33] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
+[2025-11-04 13:56:31] === INICIO PROCESO CAPEX ===
+[2025-11-04 13:56:31] IP: 10.0.2.2
+[2025-11-04 13:56:31] URL: /api_gastos/set_gatosSae_api.php
+[2025-11-04 13:56:31] SESSION modulo: 
+[2025-11-04 13:56:31] SESSION nombre: 
+[2025-11-04 13:56:31] SAE empresa: 10
+[2025-11-04 13:56:31] SAE host: C:\Program Files (x86)\Common Files\Aspel\Sistemas Aspel\SAE9.00\Empresa10\Datos\SAE90EMPRE10.fdb
+[2025-11-04 13:56:31] POST raw (empresa): (no enviada)
+[2025-11-04 13:56:31] POST keys: 
+[2025-11-04 13:56:31] POST datos (len=0) => 
+[2025-11-04 13:56:31] === Transacción iniciada ===
+[2025-11-04 13:56:31] Generales: {"empresaId":"08","nmem":"10","fecha":"2025-11-04","fechaHoy":"2025-11-04","suRefer":"MP003","camentarioDoc":"SF-MP-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID002 | errrrrrrrrrrrrrrrr","comentario_doc_libre":"rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr","tipoCapex":"Sin Factura","tipoGasto":"Mantenimiento Preventivo","tipoProdSA":"","tipoProve":"COMPVID002","nombreProvedor":"CONECTA IT Y ASOCIADOS S DE RL DE CV","tipoProve_Clave":"COMPVID002","tipoProve_Nombre":"CONECTA IT Y ASOCIADOS S DE RL DE CV","tipoProyec":"PROYECTO VALLE DE GUADALUPE","tipoProyec_Id":"1","tipoProyec_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoPresu":"Presupuesto A1","tipoPresu_Id":1,"tipoPresu_Nombre":"1 - Presupuesto A1","tipoPresu_Monto":"Presupuesto A1","tipoZona":"CIUADAD DE MEXICO CDMX 3","tipoSuper1":"34","tipoSuper1_Clave":"34","tipoSuper1_Texto":"34 - AUDRA ANNETH GAMBOA RODRIGUEZ","tipoSuper1_Nombre":"AUDRA ANNETH GAMBOA RODRIGUEZ","tipoTec":"SONIA VAZQUEZ CRUZ","tipoTec_Texto":"PROVVID004 - SONIA VAZQUEZ CRUZ","toneladas":"23","garantia":"Si","tipoEconomi":"23COXPVG","tipoEconomi_Id":"23COXPVG","tipoEconomi_Clave":"23COXPVG","tipoEconomi_Nombre":"PROYECTO VALLE DE GUADALUPE","tipoInciden":"23","tipoArea":"COMPRAS Y SERVICIOS","tipoArea_Id":"1","tipoArea_Nombre":"COMPRAS Y SERVICIOS","tipoDepartamento":"Compras","tipoVehi":"NW4116B","elaboro":"capex","semana":"45","tipoGerente":"805","tipoGerente_Clave":"805","tipoGerente_Texto":"805 - JAIME  AGUILAR NAJERA","tipoGerente_Nombre":"JAIME  AGUILAR NAJERA","tipoVuelta":"112","cuadrilla":"1","enviarAProve":"COMPVID004","enviarAProveNombre":"FIDEICOMISO F\/1596","enviarAProve_Clave":"COMPVID004","enviarAProve_Nombre":"FIDEICOMISO F\/1596","tipoMone":"1","tipoMoneda":"1","tipoMone_Nombre":"Pesos","cambioMoneda":"","fechaAplicacion":"2025-11-04T14:02:37","folioSae":"MP0000002","folioSaeP":"MP","subtotal":200,"retISR":0,"retIVA":0,"impuestos":0,"total":200,"tiempoinicial":"2025-11-04 14:02:03"}
+[2025-11-04 13:56:31] Partidas count: 1
+[2025-11-04 13:56:31] folioSae=MP0000002 | folioSae2=2 | folioSaeS=MP | tipoMoneda=1 | cambioMoneda=1
+[2025-11-04 13:56:31] subtotal=200 | impuestos=0 | retISR=0 | retIVA=0 | total=200
+[2025-11-04 13:56:31] comentarioDoc='SF-MP-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID002 | errrrrrrrrrrrrrrrr 45-MP003-23' | fechaBD='2025-11-04 00:00:00' | fechaBDMy='2025-11-04 14:02:37'
+[2025-11-04 13:56:31] FB FOLIOSC SQL => UPDATE FOLIOSC10 
+                 SET ULT_DOC = '2', FECH_ULT_DOC = '2025-11-04 13:56:31'
+                 WHERE TIP_DOC = 'q' AND SERIE = 'MP'
+[2025-11-04 13:56:31] FB FOLIOSC OK
+[2025-11-04 13:56:31] FB OBS_DOCC SQL => SELECT FIRST 1 CVE_OBS FROM OBS_DOCC10 ORDER BY CVE_OBS DESC
+[2025-11-04 13:56:31] OBS_DOCC ultimo=6, nuevo=7
+[2025-11-04 13:56:31] FB OBS_DOCC INSERT DOC SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (7, 'SF-MP-CIUADAD DE MEXICO CDMX 3-34-SV-COMPVID002 | errrrrrrrrrrrrrrrr 45-MP003-23')
+[2025-11-04 13:56:31] FB OBS_DOCC INSERT DOC OK
+[2025-11-04 13:56:31] FB COMPQ SQL => INSERT INTO COMPQ10 (
+            TIP_DOC, CVE_DOC, CVE_CLPV, STATUS, SU_REFER,
+            FECHA_DOC, FECHA_REC, FECHA_PAG, FECHA_CANCELA,
+            CAN_TOT, IMP_TOT1, IMP_TOT2, IMP_TOT3, IMP_TOT4,
+            IMP_TOT5, IMP_TOT6, IMP_TOT7, IMP_TOT8,
+            DES_TOT, DES_FIN, TOT_IND, OBS_COND, CVE_OBS,
+            NUM_ALMA, ACT_CXP, ACT_COI, ENLAZADO,
+            TIP_DOC_E, NUM_MONED, TIPCAMB, NUM_PAGOS,
+            FECHAELAB, SERIE, FOLIO, CTLPOL, ESCFD,
+            CONTADO, BLOQ, DES_FIN_PORC, DES_TOT_PORC,
+            IMPORTE, TIP_DOC_ANT, DOC_ANT, TIP_DOC_SIG,
+            DOC_SIG, FORMAENVIO, METODODEPAGO
+        ) VALUES (
+            'q', 'MP0000002', 'COMPVID002', 'E', 'MP003',
+            '2025-11-04 00:00:00', '2025-11-04 00:00:00', '2025-11-04 00:00:00', NULL,
+            200, 0, 0, 0, 0,
+            NULL, NULL, NULL, NULL,
+            0, 0, 0, NULL, 7,
+            1, 'S', 'N', 'O',
+            'O', 1, 1, NULL,
+            '2025-11-04 14:02:37', 'MP', 2, 0, 'S',
+            'N', 'N', 0, 0,
+            200, '', '', NULL,
+            NULL, NULL, 'PUE'
+        )
+[2025-11-04 13:56:31] FB COMPQ OK
+[2025-11-04 13:56:31] FB OBS_DOCC INSERT PAR SQL => INSERT INTO OBS_DOCC10 (CVE_OBS, STR_OBS) VALUES (8, 'eeeee')
+[2025-11-04 13:56:31] FB OBS_DOCC INSERT PAR OK
+[2025-11-04 13:56:31] FB PAR_COMPQ SQL => INSERT INTO PAR_COMPQ10 (
+                CVE_DOC, NUM_PAR, CVE_ART, CANT, PXR, PREC, COST, 
+                IMPU1, IMPU2, IMPU3, IMPU4, IMP1APLA, IMP2APLA, IMP3APLA, IMP4APLA, 
+                TOTIMP1, TOTIMP2, TOTIMP3, TOTIMP4, DESCU, ACT_INV, TIP_CAM, 
+                UNI_VENTA, TIPO_ELEM, TIPO_PROD, CVE_OBS, TOT_PARTIDA
+            ) VALUES (
+                'MP0000002', 1, 'EQUIP1-001', 1, 0, 200, 200,
+                0, 0, 0, 0, 6, 6, 6, 0,
+                0, 0, 0, 0, 0, 0, 1,
+                'pz', 'N', 'P', 8, 200
+            )
+[2025-11-04 13:56:31] FB PAR_COMPQ OK
+[2025-11-04 13:56:31] FB PAR_COMPQ_CLIB SQL => INSERT INTO PAR_COMPQ_CLIB10 (CLAVE_DOC, NUM_PART, CAMPLIB1) 
+                                VALUES ('MP0000002', 1, 'eeeeeeeeeeeeeeeeee')
+[2025-11-04 13:56:31] FB PAR_COMPQ_CLIB OK
+[2025-11-04 13:56:31] FB COMPQ_CLIB INSERT SQL => INSERT INTO COMPQ_CLIB10 (CLAVE_DOC) VALUES ('MP0000002')
+[2025-11-04 13:56:31] FB COMPQ_CLIB INSERT OK
+[2025-11-04 13:56:31] FB COMPQ_CLIB UPDATE SQL => UPDATE COMPQ_CLIB10 
+                SET CAMPLIB1  = 'Sin Factura',           -- 1  Tipo de Capex
+                    CAMPLIB2  = 'Mantenimiento Preventivo',           -- 2  Tipo de Gasto
+                    CAMPLIB3  = '2025-11-04 00:00:00',         -- 3  Fecha de Aplicación
+                    CAMPLIB4  = 'CIUADAD DE MEXICO CDMX 3',            -- 4  Zona   (ABREV + NOMBRE)
+                    CAMPLIB5  = '34 AUDRA ANNETH GAMBOA RODRIGUEZ',          -- 5  Supervisor
+                    CAMPLIB6  = 'SONIA VAZQUEZ CRUZ',             -- 6  Técnico
+                    CAMPLIB7  = '23',           -- 7  Peso TN
+                    CAMPLIB8  = 'PROYECTO VALLE DE GUADALUPE',          -- 8  Proyecto
+                    CAMPLIB9  = 'Presupuesto A1',         -- 9  Presupuesto
+                    CAMPLIB10 = 'Si',            -- 10 Garantía
+                    CAMPLIB11 = '23COXPVG',           -- 11 No Económico
+                    CAMPLIB12 = '23',          -- 12 Folio Incidencia
+                    CAMPLIB13 = 'COMPRAS Y SERVICIOS',            -- 13 Área de Manto  (⚠️ antes tenías departamento)
+                    CAMPLIB14 = 'Compras',        -- 14 Departamento   (⚠️ antes tenías área)
+                    CAMPLIB15 = 'NW4116B',            -- 15 Vehículo
+                    CAMPLIB16 = 'capex',  -- 16 Elaboró
+                    CAMPLIB17 = '45',              -- 17 Semana
+                    CAMPLIB18 = '805',         -- 18 Gerente
+                    CAMPLIB19 = '112',          -- 19 Vuelta
+                    CAMPLIB20 = 'FIDEICOMISO F/1596',  -- 20 Enviar a (nombre del proveedor)
+                    CAMPLIB22 = '1', -- 22 Cuadrilla
+                    CAMPLIB23 = 'rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr' -- 23 Comentario libre de mi documento
+                WHERE CLAVE_DOC = 'MP0000002'
+[2025-11-04 13:56:31] FB COMPQ_CLIB UPDATE OK
+[2025-11-04 13:56:31] FB TBLCONTROL SQL => UPDATE TBLCONTROL10
+                   SET ULT_CVE = (SELECT COALESCE(MAX(CVE_OBS), 0) FROM OBS_DOCC10)
+                   WHERE ID_TABLA = 57
+[2025-11-04 13:56:31] FB TBLCONTROL OK
+[2025-11-04 13:56:31] === FIN OK ===
+------------------------------------------------------------------------------------------------------------------------
