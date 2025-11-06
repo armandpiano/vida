@@ -1,0 +1,8 @@
+<FilesMatch "^(auth_gate|sec_sql|conexionSae)\.php$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^decoys/ - [F]
+</IfModule>
