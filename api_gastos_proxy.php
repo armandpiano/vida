@@ -2,7 +2,12 @@
 // /capex/js/api_gastos_proxy.php  (o donde lo tengas)
 
 // === Config ===
-$BASE = 'http://remoto.pass.com.mx:8082/api_gastos/';
+$clientUrl = 'http://remoto.pass.com.mx:8082/api_gastos/api/'; // Opción 1: endpoint real del cliente
+// $clientUrl = 'https://162.240.157.70/vps/hex_adapter/';     // Opción 2: demo hexagonal del VPS
+
+const API_PROXY_SECRET = 'Z3nR!k9w#vP2sXq7';
+
+$BASE = rtrim($clientUrl, '/') . '/';
 
 // Whitelist de scripts permitidos (evita SSRF)
 $ALLOW = [
@@ -39,6 +44,7 @@ curl_setopt_array($ch, [
 
 $method = $_SERVER['REQUEST_METHOD'];
 $headers = ['Expect:']; // evita 100-continue
+$bodyForSignature = '';
 
 if ($method === 'POST') {
   curl_setopt($ch, CURLOPT_POST, true);
@@ -48,6 +54,7 @@ if ($method === 'POST') {
   // 1) Si hay archivos, usar CURLFile (multipart/form-data)
   if (!empty($_FILES)) {
     $fields = $_POST;
+    $signFields = $_POST;
     foreach ($_FILES as $k => $f) {
       if (is_array($f['name'])) {
         // múltiples archivos con el mismo nombre
@@ -64,19 +71,31 @@ if ($method === 'POST') {
       }
     }
     curl_setopt($ch, CURLOPT_POSTFIELDS, $fields);
+    $bodyForSignature = http_build_query($signFields);
 
   // 2) Si el cliente envía JSON, reenviar JSON crudo
   } elseif (strpos($ct, 'application/json') !== false) {
     $raw = file_get_contents('php://input');
     curl_setopt($ch, CURLOPT_POSTFIELDS, $raw);
     $headers[] = 'Content-Type: application/json';
+    $bodyForSignature = $raw;
 
   // 3) Caso típico jQuery (x-www-form-urlencoded)
   } else {
     curl_setopt($ch, CURLOPT_POSTFIELDS, $_POST);
     // No fuerces Content-Type: cURL lo arma correcto para form-urlencode/multipart
+    $bodyForSignature = http_build_query($_POST);
   }
 }
+
+$timestamp = (string)time();
+$nonce = bin2hex(random_bytes(16));
+$baseString = $timestamp . "\n" . $nonce . "\n" . $bodyForSignature;
+$signature = base64_encode(hash_hmac('sha256', $baseString, API_PROXY_SECRET, true));
+
+$headers[] = 'X-API-Timestamp: ' . $timestamp;
+$headers[] = 'X-API-Nonce: ' . $nonce;
+$headers[] = 'X-API-Signature: ' . $signature;
 
 curl_setopt($ch, CURLOPT_HTTPHEADER, $headers);
 
